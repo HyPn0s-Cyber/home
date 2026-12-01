@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Mon, 30 Nov 2026 08:24:52 -0000</lastBuildDate><item><title>BlackHat MEA CTF Final 2026</title><link>https://ctftime.org/event/3386</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Tue, 01 Dec 2026 02:07:05 -0000</lastBuildDate><item><title>BlackHat MEA CTF Final 2026</title><link>https://ctftime.org/event/3386</link><description>
 Name: BlackHat MEA CTF Final 2026 (an &lt;a href="/ctf/826"&gt;Blackhat MEA CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 1, 2026, 3:14 p.m. &amp;mdash; 03 Dec. 2026, 15:14 UTC &amp;nbsp;&lt;a href="/event/3386.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -55,7 +55,7 @@ Event organizers:
 &lt;a href="/team/309820"&gt;x3CTF&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3450</guid><start_date>20261204T180000</start_date><finish_date>20261206T180000</finish_date><logo_url>/media/events/786e257b702d338e92f52ec66515ba53.png</logo_url><url>https://x3c.tf/</url><ctftime_url>/event/3450</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 309820, "name": "x3CTF"}]</organizers><ctf_id>1153</ctf_id><ctf_name>x3ctf</ctf_name></item><item><title>bi0sCTF 2026</title><link>https://ctftime.org/event/3480</link><description>
+</description><guid>https://ctftime.org/event/3450</guid><start_date>20261204T180000</start_date><finish_date>20261206T180000</finish_date><logo_url>/media/events/x3_26_logo_square_v2.png</logo_url><url>https://x3c.tf/</url><ctftime_url>/event/3450</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 309820, "name": "x3CTF"}]</organizers><ctf_id>1153</ctf_id><ctf_name>x3ctf</ctf_name></item><item><title>bi0sCTF 2026</title><link>https://ctftime.org/event/3480</link><description>
 Name: bi0sCTF 2026 (an &lt;a href="/ctf/31"&gt;bi0sCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 5, 2026, 5 a.m. &amp;mdash; 06 Dec. 2026, 17:00 UTC &amp;nbsp;&lt;a href="/event/3480.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -223,7 +223,7 @@ Event organizers:
 &lt;a href="/team/373034"&gt;GaianSpace&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3492</guid><start_date>20270102T180000</start_date><finish_date>20270103T180000</finish_date><logo_url>/media/events/gaianspace-logo-new_1_1.png</logo_url><url>https://gaian.space/ctf</url><ctftime_url>/event/3492</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>25.00</weight><live_feed>https://ctftime.org/live/3492/</live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 373034, "name": "GaianSpace"}]</organizers><ctf_id>1284</ctf_id><ctf_name>GaianSpace CTF</ctf_name></item><item><title>UofTCTF 2027</title><link>https://ctftime.org/event/3508</link><description>
+</description><guid>https://ctftime.org/event/3492</guid><start_date>20270102T180000</start_date><finish_date>20270103T180000</finish_date><logo_url>/media/events/gaianspace-avatar-1024.png</logo_url><url>https://gaian.space/ctf</url><ctftime_url>/event/3492</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>25.00</weight><live_feed>https://ctftime.org/live/3492/</live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 373034, "name": "GaianSpace"}]</organizers><ctf_id>1284</ctf_id><ctf_name>GaianSpace CTF</ctf_name></item><item><title>UofTCTF 2027</title><link>https://ctftime.org/event/3508</link><description>
 Name: UofTCTF 2027 (an &lt;a href="/ctf/1052"&gt;UofTCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Jan. 9, 2027, midnight &amp;mdash; 11 Jan. 2027, 00:00 UTC &amp;nbsp;&lt;a href="/event/3508.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
