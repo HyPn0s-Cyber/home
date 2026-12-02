@@ -1,19 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Tue, 01 Dec 2026 02:07:05 -0000</lastBuildDate><item><title>BlackHat MEA CTF Final 2026</title><link>https://ctftime.org/event/3386</link><description>
-Name: BlackHat MEA CTF Final 2026 (an &lt;a href="/ctf/826"&gt;Blackhat MEA CTF&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 1, 2026, 3:14 p.m. &amp;mdash; 03 Dec. 2026, 15:14 UTC &amp;nbsp;&lt;a href="/event/3386.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
-Location: &lt;a href="http://maps.yandex.com/?text=Riyadh%2C%20Saudi%20Arabia"&gt;Riyadh, Saudi Arabia&lt;/a&gt;&lt;br/&gt;
-Offical URL: &lt;a href="https://blackhatmea.com/capture-the-flag" rel="nofollow"&gt;https://blackhatmea.com/capture-the-flag&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0.00&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/54707"&gt;SAFCSP&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3386</guid><start_date>20261201T151459</start_date><finish_date>20261203T151459</finish_date><logo_url>/media/events/9f419586e0dedbff0130e6f487ddc54c_1.png</logo_url><url>https://blackhatmea.com/capture-the-flag</url><ctftime_url>/event/3386</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Prequalified</restrictions><location>Riyadh, Saudi Arabia</location><onsite>True</onsite><organizers>[{"id": 54707, "name": "SAFCSP"}]</organizers><ctf_id>826</ctf_id><ctf_name>Blackhat MEA CTF</ctf_name></item><item><title>2026 Qiangwang Challenge on Cyber Mimic Defense Finals</title><link>https://ctftime.org/event/3509</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Wed, 02 Dec 2026 02:33:40 -0000</lastBuildDate><item><title>2026 Qiangwang Challenge on Cyber Mimic Defense Finals</title><link>https://ctftime.org/event/3509</link><description>
 Name: 2026 Qiangwang Challenge on Cyber Mimic Defense Finals (an &lt;a href="/ctf/1212"&gt;Qiangwang Challenge on Cyber Mimic Defense&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 3, 2026, 4 a.m. &amp;mdash; 06 Dec. 2026, 04:00 UTC &amp;nbsp;&lt;a href="/event/3509.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Hack quest&lt;br/&gt;
@@ -69,7 +55,21 @@ Event organizers:
 &lt;a href="/team/662"&gt;bi0s&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3480</guid><start_date>20261205T050000</start_date><finish_date>20261206T170000</finish_date><logo_url>/media/events/dark-logo_1.png</logo_url><url>https://ctf.bi0s.in/</url><ctftime_url>/event/3480</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>79.51</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 662, "name": "bi0s"}]</organizers><ctf_id>31</ctf_id><ctf_name>bi0sCTF</ctf_name></item><item><title>niteCTF 2026</title><link>https://ctftime.org/event/3367</link><description>
+</description><guid>https://ctftime.org/event/3480</guid><start_date>20261205T050000</start_date><finish_date>20261206T170000</finish_date><logo_url>/media/events/dark-logo_1.png</logo_url><url>https://ctf.bi0s.in/</url><ctftime_url>/event/3480</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>79.51</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 662, "name": "bi0s"}]</organizers><ctf_id>31</ctf_id><ctf_name>bi0sCTF</ctf_name></item><item><title>Human vs Machine 01</title><link>https://ctftime.org/event/3519</link><description>
+Name: Human vs Machine 01 (an &lt;a href="/ctf/1773"&gt;Human vs Machine&lt;/a&gt; event.)&lt;br/&gt;
+Date: Dec. 5, 2026, 6 p.m. &amp;mdash; 07 Dec. 2026, 06:00 UTC &amp;nbsp;&lt;a href="/event/3519.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://ctf.openpandora.tech/" rel="nofollow"&gt;https://ctf.openpandora.tech/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/454278"&gt;Little Hot Peppers&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3519</guid><start_date>20261205T180000</start_date><finish_date>20261207T060000</finish_date><logo_url></logo_url><url>https://ctf.openpandora.tech/</url><ctftime_url>/event/3519</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 454278, "name": "Little Hot Peppers"}]</organizers><ctf_id>1773</ctf_id><ctf_name>Human vs Machine</ctf_name></item><item><title>niteCTF 2026</title><link>https://ctftime.org/event/3367</link><description>
 Name: niteCTF 2026 (an &lt;a href="/ctf/663"&gt;niteCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 11, 2026, noon &amp;mdash; 13 Dec. 2026, 12:00 UTC &amp;nbsp;&lt;a href="/event/3367.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -83,7 +83,7 @@ Event organizers:
 &lt;a href="/team/62713"&gt;Cryptonite&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3367</guid><start_date>20261211T120000</start_date><finish_date>20261213T120000</finish_date><logo_url>/media/events/nitectf_2.png</logo_url><url>https://nitectf.cryptonitemit.in/</url><ctftime_url>/event/3367</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>59.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 62713, "name": "Cryptonite"}]</organizers><ctf_id>663</ctf_id><ctf_name>niteCTF</ctf_name></item><item><title>Leo's 20th Birthday Bash</title><link>https://ctftime.org/event/3498</link><description>
+</description><guid>https://ctftime.org/event/3367</guid><start_date>20261211T120000</start_date><finish_date>20261213T120000</finish_date><logo_url>/media/events/nitectf_logo.png</logo_url><url>https://nitectf.cryptonitemit.in/</url><ctftime_url>/event/3367</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>59.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 62713, "name": "Cryptonite"}]</organizers><ctf_id>663</ctf_id><ctf_name>niteCTF</ctf_name></item><item><title>Leo's 20th Birthday Bash</title><link>https://ctftime.org/event/3498</link><description>
 Name: Leo&amp;#39;s 20th Birthday Bash (an &lt;a href="/ctf/1757"&gt;Leo&amp;#39;s Birthday Bash&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 12, 2026, 1 a.m. &amp;mdash; 13 Dec. 2026, 01:00 UTC &amp;nbsp;&lt;a href="/event/3498.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Hack quest&lt;br/&gt;
@@ -125,7 +125,21 @@ Event organizers:
 &lt;a href="/team/393723"&gt;sarrus&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3475</guid><start_date>20261217T190000</start_date><finish_date>20261219T070000</finish_date><logo_url>/media/events/image_1.jpg</logo_url><url>https://shellmates.club/</url><ctftime_url>/event/3475</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>22.90</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 393723, "name": "sarrus"}]</organizers><ctf_id>527</ctf_id><ctf_name>BSides Algiers</ctf_name></item><item><title>Cyber Ninja CTF 2026 - BLACKOUT</title><link>https://ctftime.org/event/3490</link><description>
+</description><guid>https://ctftime.org/event/3475</guid><start_date>20261217T190000</start_date><finish_date>20261219T070000</finish_date><logo_url>/media/events/image_1.jpg</logo_url><url>https://shellmates.club/</url><ctftime_url>/event/3475</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>22.90</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 393723, "name": "sarrus"}]</organizers><ctf_id>527</ctf_id><ctf_name>BSides Algiers</ctf_name></item><item><title>Securinets CTF Finals 2026</title><link>https://ctftime.org/event/3520</link><description>
+Name: Securinets CTF Finals 2026 (an &lt;a href="/ctf/105"&gt;Securinets CTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Dec. 19, 2026, 8 a.m. &amp;mdash; 20 Dec. 2026, 19:00 UTC &amp;nbsp;&lt;a href="/event/3520.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
+Location: &lt;a href="http://maps.yandex.com/?text=INSAT%20University%2C%20Tunis%2C%20Tunisia"&gt;INSAT University, Tunis, Tunisia&lt;/a&gt;&lt;br/&gt;
+Offical URL: &lt;a href="https://ctf.securinets.tn/" rel="nofollow"&gt;https://ctf.securinets.tn/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/5084"&gt;Securinets&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3520</guid><start_date>20261219T080000</start_date><finish_date>20261220T190000</finish_date><logo_url>/media/events/logo_141.png</logo_url><url>https://ctf.securinets.tn/</url><ctftime_url>/event/3520</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Prequalified</restrictions><location>INSAT University, Tunis, Tunisia</location><onsite>True</onsite><organizers>[{"id": 5084, "name": "Securinets"}]</organizers><ctf_id>105</ctf_id><ctf_name>Securinets CTF</ctf_name></item><item><title>Cyber Ninja CTF 2026 - BLACKOUT</title><link>https://ctftime.org/event/3490</link><description>
 Name: Cyber Ninja CTF 2026 - BLACKOUT (an &lt;a href="/ctf/1739"&gt;Cyber Ninja CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 19, 2026, 9 a.m. &amp;mdash; 20 Dec. 2026, 09:00 UTC &amp;nbsp;&lt;a href="/event/3490.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -209,7 +223,7 @@ Event organizers:
 &lt;a href="/team/427687"&gt;OxV01D&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3511</guid><start_date>20261229T120000</start_date><finish_date>20261231T120000</finish_date><logo_url>/media/events/Neon_CTF_Qualifiers__The_Final_Exploit.png</logo_url><url>https://voidteamjo.com/</url><ctftime_url>/event/3511</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 427687, "name": "OxV01D"}]</organizers><ctf_id>1766</ctf_id><ctf_name>THE FINAL EXPLOIT CTF</ctf_name></item><item><title>GaianSpace Perihelion CTF 2027</title><link>https://ctftime.org/event/3492</link><description>
+</description><guid>https://ctftime.org/event/3511</guid><start_date>20261229T120000</start_date><finish_date>20261231T120000</finish_date><logo_url>/media/events/4629f1fb-d404-4b4b-bd6a-4d0fe1cb157d.png</logo_url><url>https://voidteamjo.com/</url><ctftime_url>/event/3511</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 427687, "name": "OxV01D"}]</organizers><ctf_id>1766</ctf_id><ctf_name>THE FINAL EXPLOIT CTF</ctf_name></item><item><title>GaianSpace Perihelion CTF 2027</title><link>https://ctftime.org/event/3492</link><description>
 Name: GaianSpace Perihelion CTF 2027 (an &lt;a href="/ctf/1284"&gt;GaianSpace CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Jan. 2, 2027, 6 p.m. &amp;mdash; 03 Jan. 2027, 18:00 UTC &amp;nbsp;&lt;a href="/event/3492.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
