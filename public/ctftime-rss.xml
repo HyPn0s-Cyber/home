@@ -1,19 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Wed, 02 Dec 2026 02:33:40 -0000</lastBuildDate><item><title>2026 Qiangwang Challenge on Cyber Mimic Defense Finals</title><link>https://ctftime.org/event/3509</link><description>
-Name: 2026 Qiangwang Challenge on Cyber Mimic Defense Finals (an &lt;a href="/ctf/1212"&gt;Qiangwang Challenge on Cyber Mimic Defense&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 3, 2026, 4 a.m. &amp;mdash; 06 Dec. 2026, 04:00 UTC &amp;nbsp;&lt;a href="/event/3509.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Hack quest&lt;br/&gt;
-&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
-Location: &lt;a href="http://maps.yandex.com/?text=Nanjing%2C%20China"&gt;Nanjing, China&lt;/a&gt;&lt;br/&gt;
-Offical URL: &lt;a href="https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration" rel="nofollow"&gt;https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0.00&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/364644"&gt;LoveFromMimic&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3509</guid><start_date>20261203T040000</start_date><finish_date>20261206T040000</finish_date><logo_url></logo_url><url>https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration</url><ctftime_url>/event/3509</ctftime_url><format>3</format><format_text>Hack quest</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location>Nanjing, China</location><onsite>True</onsite><organizers>[{"id": 364644, "name": "LoveFromMimic"}]</organizers><ctf_id>1212</ctf_id><ctf_name>Qiangwang Challenge on Cyber Mimic Defense</ctf_name></item><item><title>TUCTF 2026</title><link>https://ctftime.org/event/3518</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Thu, 03 Dec 2026 07:26:21 -0000</lastBuildDate><item><title>TUCTF 2026</title><link>https://ctftime.org/event/3518</link><description>
 Name: TUCTF 2026 (an &lt;a href="/ctf/147"&gt;TU CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 4, 2026, 10 a.m. &amp;mdash; 06 Dec. 2026, 18:00 UTC &amp;nbsp;&lt;a href="/event/3518.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
