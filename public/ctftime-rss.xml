@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Thu, 03 Dec 2026 07:26:21 -0000</lastBuildDate><item><title>TUCTF 2026</title><link>https://ctftime.org/event/3518</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Fri, 04 Dec 2026 07:54:43 -0000</lastBuildDate><item><title>TUCTF 2026</title><link>https://ctftime.org/event/3518</link><description>
 Name: TUCTF 2026 (an &lt;a href="/ctf/147"&gt;TU CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 4, 2026, 10 a.m. &amp;mdash; 06 Dec. 2026, 18:00 UTC &amp;nbsp;&lt;a href="/event/3518.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -111,7 +111,21 @@ Event organizers:
 &lt;a href="/team/393723"&gt;sarrus&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3475</guid><start_date>20261217T190000</start_date><finish_date>20261219T070000</finish_date><logo_url>/media/events/image_1.jpg</logo_url><url>https://shellmates.club/</url><ctftime_url>/event/3475</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>22.90</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 393723, "name": "sarrus"}]</organizers><ctf_id>527</ctf_id><ctf_name>BSides Algiers</ctf_name></item><item><title>Securinets CTF Finals 2026</title><link>https://ctftime.org/event/3520</link><description>
+</description><guid>https://ctftime.org/event/3475</guid><start_date>20261217T190000</start_date><finish_date>20261219T070000</finish_date><logo_url>/media/events/image_1.jpg</logo_url><url>https://shellmates.club/</url><ctftime_url>/event/3475</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>22.90</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 393723, "name": "sarrus"}]</organizers><ctf_id>527</ctf_id><ctf_name>BSides Algiers</ctf_name></item><item><title>Root the Night: OffSec Dubai Chapter CTF 2026</title><link>https://ctftime.org/event/3523</link><description>
+Name: Root the Night: OffSec Dubai Chapter CTF 2026 (an &lt;a href="/ctf/1784"&gt;Root the Night&lt;/a&gt; event.)&lt;br/&gt;
+Date: Dec. 18, 2026, 2 p.m. &amp;mdash; 18 Dec. 2026, 16:00 UTC &amp;nbsp;&lt;a href="/event/3523.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
+Location: &lt;a href="http://maps.yandex.com/?text=UAE%2C%20Dubai"&gt;UAE, Dubai&lt;/a&gt;&lt;br/&gt;
+Offical URL: &lt;a href="https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105" rel="nofollow"&gt;https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/457856"&gt;OffSec UAE Chapter&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3523</guid><start_date>20261218T140000</start_date><finish_date>20261218T160000</finish_date><logo_url>/media/events/2352090.png</logo_url><url>https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105</url><ctftime_url>/event/3523</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location>UAE, Dubai</location><onsite>True</onsite><organizers>[{"id": 457856, "name": "OffSec UAE Chapter"}]</organizers><ctf_id>1784</ctf_id><ctf_name>Root the Night</ctf_name></item><item><title>Securinets CTF Finals 2026</title><link>https://ctftime.org/event/3520</link><description>
 Name: Securinets CTF Finals 2026 (an &lt;a href="/ctf/105"&gt;Securinets CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 19, 2026, 8 a.m. &amp;mdash; 20 Dec. 2026, 19:00 UTC &amp;nbsp;&lt;a href="/event/3520.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -195,8 +209,8 @@ Event organizers:
 &lt;a href="/team/454659"&gt;pothloe cft&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3516</guid><start_date>20261227T200000</start_date><finish_date>20261229T200000</finish_date><logo_url></logo_url><url>https://pothloe.cc/</url><ctftime_url>/event/3516</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 454659, "name": "pothloe cft"}]</organizers><ctf_id>1764</ctf_id><ctf_name>pothloe CTF</ctf_name></item><item><title>THE FINAL EXPLOIT CTF 2026—QUALIFIERS</title><link>https://ctftime.org/event/3511</link><description>
-Name: THE FINAL EXPLOIT CTF 2026—QUALIFIERS (an &lt;a href="/ctf/1766"&gt;THE FINAL EXPLOIT CTF&lt;/a&gt; event.)&lt;br/&gt;
+</description><guid>https://ctftime.org/event/3516</guid><start_date>20261227T200000</start_date><finish_date>20261229T200000</finish_date><logo_url></logo_url><url>https://pothloe.cc/</url><ctftime_url>/event/3516</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 454659, "name": "pothloe cft"}]</organizers><ctf_id>1764</ctf_id><ctf_name>pothloe CTF</ctf_name></item><item><title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS</title><link>https://ctftime.org/event/3511</link><description>
+Name: THE FINAL EXPLOIT CTF 2026- QUALIFIERS (an &lt;a href="/ctf/1766"&gt;THE FINAL EXPLOIT CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 29, 2026, noon &amp;mdash; 31 Dec. 2026, 12:00 UTC &amp;nbsp;&lt;a href="/event/3511.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
 &lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
@@ -237,7 +251,21 @@ Event organizers:
 &lt;a href="/team/139261"&gt;UofTCTF&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3508</guid><start_date>20270109T000000</start_date><finish_date>20270111T000000</finish_date><logo_url>/media/events/7b576d2f44aeac3b063383d70b37d407.jpg</logo_url><url>https://ctf.uoftctf.org/</url><ctftime_url>/event/3508</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>50.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 139261, "name": "UofTCTF"}]</organizers><ctf_id>1052</ctf_id><ctf_name>UofTCTF</ctf_name></item><item><title>LA CTF 2027</title><link>https://ctftime.org/event/3515</link><description>
+</description><guid>https://ctftime.org/event/3508</guid><start_date>20270109T000000</start_date><finish_date>20270111T000000</finish_date><logo_url>/media/events/7b576d2f44aeac3b063383d70b37d407.jpg</logo_url><url>https://ctf.uoftctf.org/</url><ctftime_url>/event/3508</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>50.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 139261, "name": "UofTCTF"}]</organizers><ctf_id>1052</ctf_id><ctf_name>UofTCTF</ctf_name></item><item><title>2027 Embedded Capture the Flag</title><link>https://ctftime.org/event/3527</link><description>
+Name: 2027 Embedded Capture the Flag (an &lt;a href="/ctf/364"&gt;MITRE eCTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Jan. 20, 2027, 5 p.m. &amp;mdash; 14 April 2027, 16:00 UTC &amp;nbsp;&lt;a href="/event/3527.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Attack-Defense&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://ectf.mitre.org/" rel="nofollow"&gt;https://ectf.mitre.org/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/87292"&gt;ectfmitre&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3527</guid><start_date>20270120T170000</start_date><finish_date>20270414T160000</finish_date><logo_url></logo_url><url>https://ectf.mitre.org/</url><ctftime_url>/event/3527</ctftime_url><format>2</format><format_text>Attack-Defense</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Academic</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 87292, "name": "ectfmitre"}]</organizers><ctf_id>364</ctf_id><ctf_name>MITRE eCTF</ctf_name></item><item><title>LA CTF 2027</title><link>https://ctftime.org/event/3515</link><description>
 Name: LA CTF 2027 (an &lt;a href="/ctf/820"&gt;LA CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Feb. 20, 2027, 2 a.m. &amp;mdash; 22 Feb. 2027, 02:00 UTC &amp;nbsp;&lt;a href="/event/3515.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
