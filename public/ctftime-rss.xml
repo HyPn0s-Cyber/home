@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Sun, 06 Dec 2026 20:30:20 -0000</lastBuildDate><item><title>niteCTF 2026</title><link>https://ctftime.org/event/3367</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Mon, 07 Dec 2026 08:17:18 -0000</lastBuildDate><item><title>niteCTF 2026</title><link>https://ctftime.org/event/3367</link><description>
 Name: niteCTF 2026 (an &lt;a href="/ctf/663"&gt;niteCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 11, 2026, noon &amp;mdash; 13 Dec. 2026, 12:00 UTC &amp;nbsp;&lt;a href="/event/3367.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -27,7 +27,21 @@ Event organizers:
 &lt;a href="/team/453781"&gt;SanguineChameleon&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3498</guid><start_date>20261212T010000</start_date><finish_date>20261213T010000</finish_date><logo_url>/media/events/this-is-not-a-clue.png</logo_url><url>https://dmoj.ca/contest/leo20</url><ctftime_url>/event/3498</ctftime_url><format>3</format><format_text>Hack quest</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Casual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 453781, "name": "SanguineChameleon"}]</organizers><ctf_id>1757</ctf_id><ctf_name>Leo's Birthday Bash</ctf_name></item><item><title>OTERIA Cyber Cup #4</title><link>https://ctftime.org/event/3505</link><description>
+</description><guid>https://ctftime.org/event/3498</guid><start_date>20261212T010000</start_date><finish_date>20261213T010000</finish_date><logo_url>/media/events/this-is-not-a-clue.png</logo_url><url>https://dmoj.ca/contest/leo20</url><ctftime_url>/event/3498</ctftime_url><format>3</format><format_text>Hack quest</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Casual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 453781, "name": "SanguineChameleon"}]</organizers><ctf_id>1757</ctf_id><ctf_name>Leo's Birthday Bash</ctf_name></item><item><title>L3m0n CTF 2026 (Finals)</title><link>https://ctftime.org/event/3532</link><description>
+Name: L3m0n CTF 2026 (Finals) (an &lt;a href="/ctf/1468"&gt;L3m0n CTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Dec. 12, 2026, 4:30 a.m. &amp;mdash; 13 Dec. 2026, 04:30 UTC &amp;nbsp;&lt;a href="/event/3532.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
+Location: &lt;a href="http://maps.yandex.com/?text=Amrita%20Vishwa%20Vidhyapeetham%2C%20Ettimadai%20Campus%2C%20Coimbatore"&gt;Amrita Vishwa Vidhyapeetham, Ettimadai Campus, Coimbatore&lt;/a&gt;&lt;br/&gt;
+Offical URL: &lt;a href="https://l3m0nctf.xyz/" rel="nofollow"&gt;https://l3m0nctf.xyz/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/417627"&gt;L3m0n CTF&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3532</guid><start_date>20261212T043000</start_date><finish_date>20261213T043000</finish_date><logo_url>/media/events/logo_5.jpeg</logo_url><url>https://l3m0nctf.xyz/</url><ctftime_url>/event/3532</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed>https://ctftime.org/live/3532/</live_feed><restrictions>Open</restrictions><location>Amrita Vishwa Vidhyapeetham, Ettimadai Campus, Coimbatore</location><onsite>True</onsite><organizers>[{"id": 417627, "name": "L3m0n CTF"}]</organizers><ctf_id>1468</ctf_id><ctf_name>L3m0n CTF</ctf_name></item><item><title>OTERIA Cyber Cup #4</title><link>https://ctftime.org/event/3505</link><description>
 Name: OTERIA Cyber Cup #4 (an &lt;a href="/ctf/1740"&gt;OTERIA Cyber Cup&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 12, 2026, 9 a.m. &amp;mdash; 12 Dec. 2026, 17:00 UTC &amp;nbsp;&lt;a href="/event/3505.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -41,7 +55,21 @@ Event organizers:
 &lt;a href="/team/190074"&gt;OteriHack&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3505</guid><start_date>20261212T090000</start_date><finish_date>20261212T170000</finish_date><logo_url></logo_url><url>https://www.oteria-cyber-cup.fr/</url><ctftime_url>/event/3505</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Academic</restrictions><location>France, Gennevilliers</location><onsite>True</onsite><organizers>[{"id": 190074, "name": "OteriHack"}]</organizers><ctf_id>1740</ctf_id><ctf_name>OTERIA Cyber Cup</ctf_name></item><item><title>BSides Algiers 2026</title><link>https://ctftime.org/event/3475</link><description>
+</description><guid>https://ctftime.org/event/3505</guid><start_date>20261212T090000</start_date><finish_date>20261212T170000</finish_date><logo_url></logo_url><url>https://www.oteria-cyber-cup.fr/</url><ctftime_url>/event/3505</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Academic</restrictions><location>France, Gennevilliers</location><onsite>True</onsite><organizers>[{"id": 190074, "name": "OteriHack"}]</organizers><ctf_id>1740</ctf_id><ctf_name>OTERIA Cyber Cup</ctf_name></item><item><title>SecurITy Challenge - VianuCTF 2026 Qualifiers</title><link>https://ctftime.org/event/3524</link><description>
+Name: SecurITy Challenge - VianuCTF 2026 Qualifiers (an &lt;a href="/ctf/1458"&gt;SecurITy Challenge - VianuCTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Dec. 12, 2026, 10 a.m. &amp;mdash; 13 Dec. 2026, 10:00 UTC &amp;nbsp;&lt;a href="/event/3524.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://vianuhack.club/" rel="nofollow"&gt;https://vianuhack.club/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/379530"&gt;vianu_hack&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3524</guid><start_date>20261212T100000</start_date><finish_date>20261213T100000</finish_date><logo_url>/media/events/315871f5-7f2b-499a-9cef-228c39dc20d2.png</logo_url><url>https://vianuhack.club/</url><ctftime_url>/event/3524</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Individual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 379530, "name": "vianu_hack"}]</organizers><ctf_id>1458</ctf_id><ctf_name>SecurITy Challenge - VianuCTF</ctf_name></item><item><title>BSides Algiers 2026</title><link>https://ctftime.org/event/3475</link><description>
 Name: BSides Algiers 2026 (an &lt;a href="/ctf/527"&gt;BSides Algiers&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 17, 2026, 7 p.m. &amp;mdash; 19 Dec. 2026, 07:00 UTC &amp;nbsp;&lt;a href="/event/3475.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -209,7 +237,21 @@ Event organizers:
 &lt;a href="/team/87292"&gt;ectfmitre&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3527</guid><start_date>20270120T170000</start_date><finish_date>20270414T160000</finish_date><logo_url></logo_url><url>https://ectf.mitre.org/</url><ctftime_url>/event/3527</ctftime_url><format>2</format><format_text>Attack-Defense</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Academic</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 87292, "name": "ectfmitre"}]</organizers><ctf_id>364</ctf_id><ctf_name>MITRE eCTF</ctf_name></item><item><title>Rawstrix CTF 2027</title><link>https://ctftime.org/event/3530</link><description>
+</description><guid>https://ctftime.org/event/3527</guid><start_date>20270120T170000</start_date><finish_date>20270414T160000</finish_date><logo_url></logo_url><url>https://ectf.mitre.org/</url><ctftime_url>/event/3527</ctftime_url><format>2</format><format_text>Attack-Defense</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Academic</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 87292, "name": "ectfmitre"}]</organizers><ctf_id>364</ctf_id><ctf_name>MITRE eCTF</ctf_name></item><item><title>SecurITy Challenge - VianuCTF 2026 Finals</title><link>https://ctftime.org/event/3525</link><description>
+Name: SecurITy Challenge - VianuCTF 2026 Finals (an &lt;a href="/ctf/1458"&gt;SecurITy Challenge - VianuCTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Jan. 23, 2027, 9 a.m. &amp;mdash; 23 Jan. 2027, 09:00 UTC &amp;nbsp;&lt;a href="/event/3525.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
+Location: &lt;a href="http://maps.yandex.com/?text=Bucharest%2C%20Romania"&gt;Bucharest, Romania&lt;/a&gt;&lt;br/&gt;
+Offical URL: &lt;a href="https://vianuhack.club/" rel="nofollow"&gt;https://vianuhack.club/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/379530"&gt;vianu_hack&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3525</guid><start_date>20270123T090000</start_date><finish_date>20270123T090000</finish_date><logo_url>/media/events/315871f5-7f2b-499a-9cef-228c39dc20d2_1.png</logo_url><url>https://vianuhack.club/</url><ctftime_url>/event/3525</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Individual</restrictions><location>Bucharest, Romania</location><onsite>True</onsite><organizers>[{"id": 379530, "name": "vianu_hack"}]</organizers><ctf_id>1458</ctf_id><ctf_name>SecurITy Challenge - VianuCTF</ctf_name></item><item><title>Rawstrix CTF 2027</title><link>https://ctftime.org/event/3530</link><description>
 Name: Rawstrix CTF 2027 (an &lt;a href="/ctf/1786"&gt;Rawstrix CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Jan. 26, 2027, 4:30 a.m. &amp;mdash; 27 Jan. 2027, 04:30 UTC &amp;nbsp;&lt;a href="/event/3530.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -223,7 +265,21 @@ Event organizers:
 &lt;a href="/team/457896"&gt;Rawstrix CTF&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3530</guid><start_date>20270126T043000</start_date><finish_date>20270127T043000</finish_date><logo_url>/media/events/rawstrix-app-icon-dark-square-1024_3.png</logo_url><url>https://rawstrix.com/ctf/</url><ctftime_url>/event/3530</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed>https://ctftime.org/live/3530/</live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 457896, "name": "Rawstrix"}]</organizers><ctf_id>1786</ctf_id><ctf_name>Rawstrix CTF</ctf_name></item><item><title>LA CTF 2027</title><link>https://ctftime.org/event/3515</link><description>
+</description><guid>https://ctftime.org/event/3530</guid><start_date>20270126T043000</start_date><finish_date>20270127T043000</finish_date><logo_url>/media/events/rawstrix-app-icon-dark-square-1024_3.png</logo_url><url>https://rawstrix.com/ctf/</url><ctftime_url>/event/3530</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed>https://ctftime.org/live/3530/</live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 457896, "name": "Rawstrix"}]</organizers><ctf_id>1786</ctf_id><ctf_name>Rawstrix CTF</ctf_name></item><item><title>BITSCTF 2027</title><link>https://ctftime.org/event/3533</link><description>
+Name: BITSCTF 2027 (an &lt;a href="/ctf/182"&gt;BITSCTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Feb. 5, 2027, 6:30 a.m. &amp;mdash; 07 Feb. 2027, 06:30 UTC &amp;nbsp;&lt;a href="/event/3533.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://ctf.bitskrieg.in/" rel="nofollow"&gt;https://ctf.bitskrieg.in/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 28.32&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/22310"&gt;BITSkrieg&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3533</guid><start_date>20270205T063000</start_date><finish_date>20270207T063000</finish_date><logo_url>/media/events/logo_wsap.jpeg</logo_url><url>https://ctf.bitskrieg.in/</url><ctftime_url>/event/3533</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>28.32</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 22310, "name": "BITSkrieg"}]</organizers><ctf_id>182</ctf_id><ctf_name>BITSCTF</ctf_name></item><item><title>LA CTF 2027</title><link>https://ctftime.org/event/3515</link><description>
 Name: LA CTF 2027 (an &lt;a href="/ctf/820"&gt;LA CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Feb. 20, 2027, 2 a.m. &amp;mdash; 22 Feb. 2027, 02:00 UTC &amp;nbsp;&lt;a href="/event/3515.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -237,7 +293,35 @@ Event organizers:
 &lt;a href="/team/185636"&gt;PBR&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3515</guid><start_date>20270220T020000</start_date><finish_date>20270222T020000</finish_date><logo_url></logo_url><url>https://lac.tf/</url><ctftime_url>/event/3515</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>75.96</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 185636, "name": "PBR"}]</organizers><ctf_id>820</ctf_id><ctf_name>LA CTF</ctf_name></item><item><title>JerseyCTF VII</title><link>https://ctftime.org/event/3458</link><description>
+</description><guid>https://ctftime.org/event/3515</guid><start_date>20270220T020000</start_date><finish_date>20270222T020000</finish_date><logo_url></logo_url><url>https://lac.tf/</url><ctftime_url>/event/3515</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>75.96</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 185636, "name": "PBR"}]</organizers><ctf_id>820</ctf_id><ctf_name>LA CTF</ctf_name></item><item><title>NullOrigin CTF Qualifier 2027: Space Edition </title><link>https://ctftime.org/event/3528</link><description>
+Name: NullOrigin CTF Qualifier 2027: Space Edition  (an &lt;a href="/ctf/1633"&gt;Null Origin&lt;/a&gt; event.)&lt;br/&gt;
+Date: Feb. 27, 2027, 4:30 a.m. &amp;mdash; 27 Feb. 2027, 16:30 UTC &amp;nbsp;&lt;a href="/event/3528.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://cyberhx.com/events/beyond-the-earth" rel="nofollow"&gt;https://cyberhx.com/events/beyond-the-earth&lt;/a&gt;&lt;br/&gt;
+Rating weight: 25.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/374041"&gt;CyberXoX&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3528</guid><start_date>20270227T043000</start_date><finish_date>20270227T163000</finish_date><logo_url>/media/events/Screenshot_From_2026-12-04_00-10-21.png</logo_url><url>https://cyberhx.com/events/beyond-the-earth</url><ctftime_url>/event/3528</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>25.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 374041, "name": "CyberXoX"}]</organizers><ctf_id>1633</ctf_id><ctf_name>Null Origin</ctf_name></item><item><title>EHAX CTF 2027</title><link>https://ctftime.org/event/3522</link><description>
+Name: EHAX CTF 2027 (an &lt;a href="/ctf/1244"&gt;EHAX CTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Feb. 27, 2027, 6:30 a.m. &amp;mdash; 28 Feb. 2027, 18:30 UTC &amp;nbsp;&lt;a href="/event/3522.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://ctf.ehax.in/" rel="nofollow"&gt;https://ctf.ehax.in/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 31.47&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/270643"&gt;EHAX&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3522</guid><start_date>20270227T063000</start_date><finish_date>20270228T183000</finish_date><logo_url>/media/events/EHAX_LOGO.png</logo_url><url>https://ctf.ehax.in/</url><ctftime_url>/event/3522</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>31.47</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 270643, "name": "EHAX"}]</organizers><ctf_id>1244</ctf_id><ctf_name>EHAX CTF</ctf_name></item><item><title>JerseyCTF VII</title><link>https://ctftime.org/event/3458</link><description>
 Name: JerseyCTF VII (an &lt;a href="/ctf/724"&gt;JerseyCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: March 13, 2027, 5 p.m. &amp;mdash; 14 March 2027, 16:00 UTC &amp;nbsp;&lt;a href="/event/3458.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
