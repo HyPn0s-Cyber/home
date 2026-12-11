@@ -1,19 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Thu, 10 Dec 2026 22:49:28 -0000</lastBuildDate><item><title>niteCTF 2026</title><link>https://ctftime.org/event/3367</link><description>
-Name: niteCTF 2026 (an &lt;a href="/ctf/663"&gt;niteCTF&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 11, 2026, noon &amp;mdash; 13 Dec. 2026, 12:00 UTC &amp;nbsp;&lt;a href="/event/3367.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
-
-Offical URL: &lt;a href="https://nitectf.cryptonitemit.in/" rel="nofollow"&gt;https://nitectf.cryptonitemit.in/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 59.00&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/62713"&gt;Cryptonite&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3367</guid><start_date>20261211T120000</start_date><finish_date>20261213T120000</finish_date><logo_url>/media/events/nitectf_logo.png</logo_url><url>https://nitectf.cryptonitemit.in/</url><ctftime_url>/event/3367</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>59.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 62713, "name": "Cryptonite"}]</organizers><ctf_id>663</ctf_id><ctf_name>niteCTF</ctf_name></item><item><title>Leo's 20th Birthday Bash</title><link>https://ctftime.org/event/3498</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Fri, 11 Dec 2026 15:08:51 -0000</lastBuildDate><item><title>Leo's 20th Birthday Bash</title><link>https://ctftime.org/event/3498</link><description>
 Name: Leo&amp;#39;s 20th Birthday Bash (an &lt;a href="/ctf/1757"&gt;Leo&amp;#39;s Birthday Bash&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 12, 2026, 1 a.m. &amp;mdash; 13 Dec. 2026, 01:00 UTC &amp;nbsp;&lt;a href="/event/3498.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Hack quest&lt;br/&gt;
