@@ -1,47 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Fri, 11 Dec 2026 15:08:51 -0000</lastBuildDate><item><title>Leo's 20th Birthday Bash</title><link>https://ctftime.org/event/3498</link><description>
-Name: Leo&amp;#39;s 20th Birthday Bash (an &lt;a href="/ctf/1757"&gt;Leo&amp;#39;s Birthday Bash&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 12, 2026, 1 a.m. &amp;mdash; 13 Dec. 2026, 01:00 UTC &amp;nbsp;&lt;a href="/event/3498.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Hack quest&lt;br/&gt;
-&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
-
-Offical URL: &lt;a href="https://dmoj.ca/contest/leo20" rel="nofollow"&gt;https://dmoj.ca/contest/leo20&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/453781"&gt;SanguineChameleon&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3498</guid><start_date>20261212T010000</start_date><finish_date>20261213T010000</finish_date><logo_url>/media/events/this-is-not-a-clue.png</logo_url><url>https://dmoj.ca/contest/leo20</url><ctftime_url>/event/3498</ctftime_url><format>3</format><format_text>Hack quest</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Casual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 453781, "name": "SanguineChameleon"}]</organizers><ctf_id>1757</ctf_id><ctf_name>Leo's Birthday Bash</ctf_name></item><item><title>L3m0n CTF 2026 (Finals)</title><link>https://ctftime.org/event/3532</link><description>
-Name: L3m0n CTF 2026 (Finals) (an &lt;a href="/ctf/1468"&gt;L3m0n CTF&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 12, 2026, 4:30 a.m. &amp;mdash; 13 Dec. 2026, 04:30 UTC &amp;nbsp;&lt;a href="/event/3532.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
-Location: &lt;a href="http://maps.yandex.com/?text=Amrita%20Vishwa%20Vidhyapeetham%2C%20Ettimadai%20Campus%2C%20Coimbatore"&gt;Amrita Vishwa Vidhyapeetham, Ettimadai Campus, Coimbatore&lt;/a&gt;&lt;br/&gt;
-Offical URL: &lt;a href="https://l3m0nctf.xyz/" rel="nofollow"&gt;https://l3m0nctf.xyz/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0.00&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/417627"&gt;L3m0n CTF&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3532</guid><start_date>20261212T043000</start_date><finish_date>20261213T043000</finish_date><logo_url>/media/events/logo_5.jpeg</logo_url><url>https://l3m0nctf.xyz/</url><ctftime_url>/event/3532</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed>https://ctftime.org/live/3532/</live_feed><restrictions>Open</restrictions><location>Amrita Vishwa Vidhyapeetham, Ettimadai Campus, Coimbatore</location><onsite>True</onsite><organizers>[{"id": 417627, "name": "L3m0n CTF"}]</organizers><ctf_id>1468</ctf_id><ctf_name>L3m0n CTF</ctf_name></item><item><title>OTERIA Cyber Cup #4</title><link>https://ctftime.org/event/3505</link><description>
-Name: OTERIA Cyber Cup #4 (an &lt;a href="/ctf/1740"&gt;OTERIA Cyber Cup&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 12, 2026, 9 a.m. &amp;mdash; 12 Dec. 2026, 17:00 UTC &amp;nbsp;&lt;a href="/event/3505.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
-Location: &lt;a href="http://maps.yandex.com/?text=France%2C%20Gennevilliers"&gt;France, Gennevilliers&lt;/a&gt;&lt;br/&gt;
-Offical URL: &lt;a href="https://www.oteria-cyber-cup.fr/" rel="nofollow"&gt;https://www.oteria-cyber-cup.fr/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/190074"&gt;OteriHack&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3505</guid><start_date>20261212T090000</start_date><finish_date>20261212T170000</finish_date><logo_url></logo_url><url>https://www.oteria-cyber-cup.fr/</url><ctftime_url>/event/3505</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Academic</restrictions><location>France, Gennevilliers</location><onsite>True</onsite><organizers>[{"id": 190074, "name": "OteriHack"}]</organizers><ctf_id>1740</ctf_id><ctf_name>OTERIA Cyber Cup</ctf_name></item><item><title>SecurITy Challenge - VianuCTF 2026 Qualifiers</title><link>https://ctftime.org/event/3524</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Sat, 12 Dec 2026 09:34:20 -0000</lastBuildDate><item><title>SecurITy Challenge - VianuCTF 2026 Qualifiers</title><link>https://ctftime.org/event/3524</link><description>
 Name: SecurITy Challenge - VianuCTF 2026 Qualifiers (an &lt;a href="/ctf/1458"&gt;SecurITy Challenge - VianuCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 12, 2026, 10 a.m. &amp;mdash; 13 Dec. 2026, 10:00 UTC &amp;nbsp;&lt;a href="/event/3524.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
