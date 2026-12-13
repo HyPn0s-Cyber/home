@@ -1,19 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Sat, 12 Dec 2026 09:34:20 -0000</lastBuildDate><item><title>SecurITy Challenge - VianuCTF 2026 Qualifiers</title><link>https://ctftime.org/event/3524</link><description>
-Name: SecurITy Challenge - VianuCTF 2026 Qualifiers (an &lt;a href="/ctf/1458"&gt;SecurITy Challenge - VianuCTF&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 12, 2026, 10 a.m. &amp;mdash; 13 Dec. 2026, 10:00 UTC &amp;nbsp;&lt;a href="/event/3524.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
-
-Offical URL: &lt;a href="https://vianuhack.club/" rel="nofollow"&gt;https://vianuhack.club/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/379530"&gt;vianu_hack&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3524</guid><start_date>20261212T100000</start_date><finish_date>20261213T100000</finish_date><logo_url>/media/events/315871f5-7f2b-499a-9cef-228c39dc20d2.png</logo_url><url>https://vianuhack.club/</url><ctftime_url>/event/3524</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Individual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 379530, "name": "vianu_hack"}]</organizers><ctf_id>1458</ctf_id><ctf_name>SecurITy Challenge - VianuCTF</ctf_name></item><item><title>BSides Algiers 2026</title><link>https://ctftime.org/event/3475</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Sun, 13 Dec 2026 04:28:05 -0000</lastBuildDate><item><title>BSides Algiers 2026</title><link>https://ctftime.org/event/3475</link><description>
 Name: BSides Algiers 2026 (an &lt;a href="/ctf/527"&gt;BSides Algiers&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 17, 2026, 7 p.m. &amp;mdash; 19 Dec. 2026, 07:00 UTC &amp;nbsp;&lt;a href="/event/3475.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
