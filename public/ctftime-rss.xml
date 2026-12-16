@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Wed, 16 Dec 2026 08:33:49 -0000</lastBuildDate><item><title>BSides Algiers 2026</title><link>https://ctftime.org/event/3475</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Wed, 16 Dec 2026 21:03:04 -0000</lastBuildDate><item><title>BSides Algiers 2026</title><link>https://ctftime.org/event/3475</link><description>
 Name: BSides Algiers 2026 (an &lt;a href="/ctf/527"&gt;BSides Algiers&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 17, 2026, 7 p.m. &amp;mdash; 19 Dec. 2026, 07:00 UTC &amp;nbsp;&lt;a href="/event/3475.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -69,21 +69,21 @@ Event organizers:
 &lt;a href="/team/16691"&gt;InfoSecIITR&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3472</guid><start_date>20261219T120000</start_date><finish_date>20261220T120000</finish_date><logo_url>/media/events/0b4a317ba84bb2bd6e871c5eec6fdb00_1_1.png</logo_url><url>https://backdoor.infoseciitr.in/</url><ctftime_url>/event/3472</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>77.38</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 16691, "name": "InfoSecIITR"}]</organizers><ctf_id>49</ctf_id><ctf_name>BackdoorCTF</ctf_name></item><item><title>Synchrony Infosec University Hackathon 2026</title><link>https://ctftime.org/event/3537</link><description>
-Name: Synchrony Infosec University Hackathon 2026 (an &lt;a href="/ctf/1451"&gt;Synchrony Infosec University Hackathon&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 20, 2026, midnight &amp;mdash; 03 Jan. 2027, 00:00 UTC &amp;nbsp;&lt;a href="/event/3537.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+</description><guid>https://ctftime.org/event/3472</guid><start_date>20261219T120000</start_date><finish_date>20261220T120000</finish_date><logo_url>/media/events/0b4a317ba84bb2bd6e871c5eec6fdb00_1_1.png</logo_url><url>https://backdoor.infoseciitr.in/</url><ctftime_url>/event/3472</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>77.38</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 16691, "name": "InfoSecIITR"}]</organizers><ctf_id>49</ctf_id><ctf_name>BackdoorCTF</ctf_name></item><item><title>Sherlock'd CTF 2026 Qualifiers</title><link>https://ctftime.org/event/3543</link><description>
+Name: Sherlock&amp;#39;d CTF 2026 Qualifiers (an &lt;a href="/ctf/1791"&gt;Sherlock&amp;#39;d&lt;/a&gt; event.)&lt;br/&gt;
+Date: Dec. 20, 2026, 4:30 a.m. &amp;mdash; 20 Dec. 2026, 16:30 UTC &amp;nbsp;&lt;a href="/event/3543.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
 &lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
-Location: &lt;a href="http://maps.yandex.com/?text=https%3A//syfinfosechackathon.org"&gt;https://syfinfosechackathon.org&lt;/a&gt;&lt;br/&gt;
-Offical URL: &lt;a href="https://syfinfosechackathon.org/" rel="nofollow"&gt;https://syfinfosechackathon.org/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0&lt;br/&gt;
+
+Offical URL: &lt;a href="https://sherlockdgdg.vercel.app/" rel="nofollow"&gt;https://sherlockdgdg.vercel.app/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
 
 Event organizers: 
 
-&lt;a href="/team/412036"&gt;Synchrony Infosec University Hackathon&lt;/a&gt; 
+&lt;a href="/team/450860"&gt;GDG RVCE&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3537</guid><start_date>20261220T000000</start_date><finish_date>20270103T000000</finish_date><logo_url></logo_url><url>https://syfinfosechackathon.org/</url><ctftime_url>/event/3537</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed>https://ctftime.org/live/3537/</live_feed><restrictions>Individual</restrictions><location>https://syfinfosechackathon.org</location><onsite>False</onsite><organizers>[{"id": 412036, "name": "Synchrony Infosec University Hackathon"}]</organizers><ctf_id>1451</ctf_id><ctf_name>Synchrony Infosec University Hackathon</ctf_name></item><item><title>idktheCTF 2026</title><link>https://ctftime.org/event/3429</link><description>
+</description><guid>https://ctftime.org/event/3543</guid><start_date>20261220T043000</start_date><finish_date>20261220T163000</finish_date><logo_url>/media/events/gdg-logo_21_1.png</logo_url><url>https://sherlockdgdg.vercel.app/</url><ctftime_url>/event/3543</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 450860, "name": "GDG RVCE"}]</organizers><ctf_id>1791</ctf_id><ctf_name>Sherlock'd</ctf_name></item><item><title>idktheCTF 2026</title><link>https://ctftime.org/event/3429</link><description>
 Name: idktheCTF 2026 (an &lt;a href="/ctf/1607"&gt;idktheCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 26, 2026, 1 a.m. &amp;mdash; 28 Dec. 2026, 04:59 UTC &amp;nbsp;&lt;a href="/event/3429.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -195,7 +195,21 @@ Event organizers:
 &lt;a href="/team/260705"&gt;JordanSec&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3514</guid><start_date>20270115T120000</start_date><finish_date>20270116T120000</finish_date><logo_url>/media/events/ee508b4ffc1461ffdd47b5506b942aac.jpg</logo_url><url>https://ctf.jordansec.org/</url><ctftime_url>/event/3514</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 260705, "name": "JordanSec"}]</organizers><ctf_id>1735</ctf_id><ctf_name>JordanSec CTF</ctf_name></item><item><title>2027 Embedded Capture the Flag</title><link>https://ctftime.org/event/3527</link><description>
+</description><guid>https://ctftime.org/event/3514</guid><start_date>20270115T120000</start_date><finish_date>20270116T120000</finish_date><logo_url>/media/events/ee508b4ffc1461ffdd47b5506b942aac.jpg</logo_url><url>https://ctf.jordansec.org/</url><ctftime_url>/event/3514</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 260705, "name": "JordanSec"}]</organizers><ctf_id>1735</ctf_id><ctf_name>JordanSec CTF</ctf_name></item><item><title>Entropy CTF</title><link>https://ctftime.org/event/3544</link><description>
+Name: Entropy CTF (an &lt;a href="/ctf/1793"&gt;Entropy CTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Jan. 16, 2027, noon &amp;mdash; 17 Jan. 2027, 12:00 UTC &amp;nbsp;&lt;a href="/event/3544.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://ctf.rarebytehub.com/events/entropy" rel="nofollow"&gt;https://ctf.rarebytehub.com/events/entropy&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/445438"&gt;Rare Byte Hub&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3544</guid><start_date>20270116T120000</start_date><finish_date>20270117T120000</finish_date><logo_url>/media/events/rare-byte-hub_2.png</logo_url><url>https://ctf.rarebytehub.com/events/entropy</url><ctftime_url>/event/3544</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 445438, "name": "Rare Byte Hub"}]</organizers><ctf_id>1793</ctf_id><ctf_name>Entropy CTF</ctf_name></item><item><title>2027 Embedded Capture the Flag</title><link>https://ctftime.org/event/3527</link><description>
 Name: 2027 Embedded Capture the Flag (an &lt;a href="/ctf/364"&gt;MITRE eCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Jan. 20, 2027, 5 p.m. &amp;mdash; 14 April 2027, 16:00 UTC &amp;nbsp;&lt;a href="/event/3527.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Attack-Defense&lt;br/&gt;
@@ -209,7 +223,21 @@ Event organizers:
 &lt;a href="/team/87292"&gt;ectfmitre&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3527</guid><start_date>20270120T170000</start_date><finish_date>20270414T160000</finish_date><logo_url></logo_url><url>https://ectf.mitre.org/</url><ctftime_url>/event/3527</ctftime_url><format>2</format><format_text>Attack-Defense</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Academic</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 87292, "name": "ectfmitre"}]</organizers><ctf_id>364</ctf_id><ctf_name>MITRE eCTF</ctf_name></item><item><title>SecurITy Challenge - VianuCTF 2026 Finals</title><link>https://ctftime.org/event/3525</link><description>
+</description><guid>https://ctftime.org/event/3527</guid><start_date>20270120T170000</start_date><finish_date>20270414T160000</finish_date><logo_url></logo_url><url>https://ectf.mitre.org/</url><ctftime_url>/event/3527</ctftime_url><format>2</format><format_text>Attack-Defense</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Academic</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 87292, "name": "ectfmitre"}]</organizers><ctf_id>364</ctf_id><ctf_name>MITRE eCTF</ctf_name></item><item><title>QUESTCON CTF 2027</title><link>https://ctftime.org/event/3545</link><description>
+Name: QUESTCON CTF 2027 (an &lt;a href="/ctf/1001"&gt;QUESTCON&lt;/a&gt; event.)&lt;br/&gt;
+Date: Jan. 23, 2027, 4:30 a.m. &amp;mdash; 24 Jan. 2027, 04:30 UTC &amp;nbsp;&lt;a href="/event/3545.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://questcon.ctf7.com/" rel="nofollow"&gt;https://questcon.ctf7.com/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/206360"&gt;OWASP_PCCOE-CORE&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3545</guid><start_date>20270123T043000</start_date><finish_date>20270124T043000</finish_date><logo_url>/media/events/Neon_Cyberpunk_QuestCon_Logo.png</logo_url><url>https://questcon.ctf7.com/</url><ctftime_url>/event/3545</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 206360, "name": "OWASP_PCCOE-CORE"}]</organizers><ctf_id>1001</ctf_id><ctf_name>QUESTCON</ctf_name></item><item><title>SecurITy Challenge - VianuCTF 2026 Finals</title><link>https://ctftime.org/event/3525</link><description>
 Name: SecurITy Challenge - VianuCTF 2026 Finals (an &lt;a href="/ctf/1458"&gt;SecurITy Challenge - VianuCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Jan. 23, 2027, 9 a.m. &amp;mdash; 23 Jan. 2027, 09:00 UTC &amp;nbsp;&lt;a href="/event/3525.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
