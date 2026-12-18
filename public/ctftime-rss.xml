@@ -1,19 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Fri, 18 Dec 2026 12:47:14 -0000</lastBuildDate><item><title>Root the Night: OffSec Dubai Chapter CTF 2026</title><link>https://ctftime.org/event/3523</link><description>
-Name: Root the Night: OffSec Dubai Chapter CTF 2026 (an &lt;a href="/ctf/1784"&gt;Root the Night&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 18, 2026, 2 p.m. &amp;mdash; 18 Dec. 2026, 16:00 UTC &amp;nbsp;&lt;a href="/event/3523.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
-Location: &lt;a href="http://maps.yandex.com/?text=UAE%2C%20Dubai"&gt;UAE, Dubai&lt;/a&gt;&lt;br/&gt;
-Offical URL: &lt;a href="https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105" rel="nofollow"&gt;https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0.00&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/457856"&gt;OffSec UAE Chapter&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3523</guid><start_date>20261218T140000</start_date><finish_date>20261218T160000</finish_date><logo_url>/media/events/2352090.png</logo_url><url>https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105</url><ctftime_url>/event/3523</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location>UAE, Dubai</location><onsite>True</onsite><organizers>[{"id": 457856, "name": "OffSec UAE Chapter"}]</organizers><ctf_id>1784</ctf_id><ctf_name>Root the Night</ctf_name></item><item><title>Securinets CTF Finals 2026</title><link>https://ctftime.org/event/3520</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Fri, 18 Dec 2026 22:00:09 -0000</lastBuildDate><item><title>Securinets CTF Finals 2026</title><link>https://ctftime.org/event/3520</link><description>
 Name: Securinets CTF Finals 2026 (an &lt;a href="/ctf/105"&gt;Securinets CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 19, 2026, 8 a.m. &amp;mdash; 20 Dec. 2026, 19:00 UTC &amp;nbsp;&lt;a href="/event/3520.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -69,7 +55,21 @@ Event organizers:
 &lt;a href="/team/450860"&gt;GDG RVCE&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3543</guid><start_date>20261220T043000</start_date><finish_date>20261220T163000</finish_date><logo_url>/media/events/gdg-logo_21_1.png</logo_url><url>https://sherlockdgdg.vercel.app/</url><ctftime_url>/event/3543</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 450860, "name": "GDG RVCE"}]</organizers><ctf_id>1791</ctf_id><ctf_name>Sherlock'd</ctf_name></item><item><title>idktheCTF 2026</title><link>https://ctftime.org/event/3429</link><description>
+</description><guid>https://ctftime.org/event/3543</guid><start_date>20261220T043000</start_date><finish_date>20261220T163000</finish_date><logo_url>/media/events/gdg-logo_21_1.png</logo_url><url>https://sherlockdgdg.vercel.app/</url><ctftime_url>/event/3543</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 450860, "name": "GDG RVCE"}]</organizers><ctf_id>1791</ctf_id><ctf_name>Sherlock'd</ctf_name></item><item><title>Operacion Carbon 2026</title><link>https://ctftime.org/event/3540</link><description>
+Name: Operacion Carbon 2026 (an &lt;a href="/ctf/1777"&gt;El Hacker Etico AI Labs: Operacion Carbon&lt;/a&gt; event.)&lt;br/&gt;
+Date: Dec. 25, 2026, 8 a.m. &amp;mdash; 27 Dec. 2026, 22:59 UTC &amp;nbsp;&lt;a href="/event/3540.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+Location: &lt;a href="http://maps.yandex.com/?text=Spain"&gt;Spain&lt;/a&gt;&lt;br/&gt;
+Offical URL: &lt;a href="https://operacioncarbon.elhackeretico.com/" rel="nofollow"&gt;https://operacioncarbon.elhackeretico.com/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/456711"&gt;elhackereticoAI&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3540</guid><start_date>20261225T080000</start_date><finish_date>20261227T225900</finish_date><logo_url>/media/events/Gemini_Generated_Image_1edjy41edjy41edj_1.jpeg</logo_url><url>https://operacioncarbon.elhackeretico.com/</url><ctftime_url>/event/3540</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Individual</restrictions><location>Spain</location><onsite>False</onsite><organizers>[{"id": 456711, "name": "elhackereticoAI"}]</organizers><ctf_id>1777</ctf_id><ctf_name>El Hacker Etico AI Labs: Operacion Carbon</ctf_name></item><item><title>idktheCTF 2026</title><link>https://ctftime.org/event/3429</link><description>
 Name: idktheCTF 2026 (an &lt;a href="/ctf/1607"&gt;idktheCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 26, 2026, 1 a.m. &amp;mdash; 28 Dec. 2026, 04:59 UTC &amp;nbsp;&lt;a href="/event/3429.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -335,4 +335,32 @@ Event organizers:
 &lt;a href="/team/212504"&gt;Undutmaning&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3481</guid><start_date>20270320T110000</start_date><finish_date>20270320T190000</finish_date><logo_url>/media/events/Undutmaning_ctfd_1.jpg</logo_url><url>https://undutmaning.se/</url><ctftime_url>/event/3481</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>44.75</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 212504, "name": "Undutmaning"}]</organizers><ctf_id>885</ctf_id><ctf_name>Undutmaning</ctf_name></item></channel></rss>
+</description><guid>https://ctftime.org/event/3481</guid><start_date>20270320T110000</start_date><finish_date>20270320T190000</finish_date><logo_url>/media/events/Undutmaning_ctfd_1.jpg</logo_url><url>https://undutmaning.se/</url><ctftime_url>/event/3481</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>44.75</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 212504, "name": "Undutmaning"}]</organizers><ctf_id>885</ctf_id><ctf_name>Undutmaning</ctf_name></item><item><title>OmniCTF 2027 Quals</title><link>https://ctftime.org/event/3534</link><description>
+Name: OmniCTF 2027 Quals (an &lt;a href="/ctf/1412"&gt;OmniCTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: July 2, 2027, 3 p.m. &amp;mdash; 04 July 2027, 15:00 UTC &amp;nbsp;&lt;a href="/event/3534.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://omnictf.com/" rel="nofollow"&gt;https://omnictf.com/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 23.96&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/383015"&gt;OmniCTF&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3534</guid><start_date>20270702T150000</start_date><finish_date>20270704T150000</finish_date><logo_url>/media/events/6c10fd33e70dae5e8d8692c88700657d.png</logo_url><url>https://omnictf.com/</url><ctftime_url>/event/3534</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>23.96</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 383015, "name": "OmniCYBR"}]</organizers><ctf_id>1412</ctf_id><ctf_name>OmniCTF</ctf_name></item><item><title>OmniCTF 2027 Finals</title><link>https://ctftime.org/event/3535</link><description>
+Name: OmniCTF 2027 Finals (an &lt;a href="/ctf/1412"&gt;OmniCTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Aug. 21, 2027, 6 a.m. &amp;mdash; 21 Aug. 2027, 15:00 UTC &amp;nbsp;&lt;a href="/event/3535.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
+Location: &lt;a href="http://maps.yandex.com/?text=Romania%2C%20Constan%C8%9Ba"&gt;Romania, Constanța&lt;/a&gt;&lt;br/&gt;
+Offical URL: &lt;a href="https://omnictf.com/" rel="nofollow"&gt;https://omnictf.com/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/383015"&gt;OmniCTF&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3535</guid><start_date>20270821T060000</start_date><finish_date>20270821T150000</finish_date><logo_url>/media/events/6c10fd33e70dae5e8d8692c88700657d_1.png</logo_url><url>https://omnictf.com/</url><ctftime_url>/event/3535</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Prequalified</restrictions><location>Romania, Constanța</location><onsite>True</onsite><organizers>[{"id": 383015, "name": "OmniCYBR"}]</organizers><ctf_id>1412</ctf_id><ctf_name>OmniCTF</ctf_name></item></channel></rss>
