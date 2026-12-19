@@ -1,47 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Sat, 19 Dec 2026 05:13:19 -0000</lastBuildDate><item><title>Securinets CTF Finals 2026</title><link>https://ctftime.org/event/3520</link><description>
-Name: Securinets CTF Finals 2026 (an &lt;a href="/ctf/105"&gt;Securinets CTF&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 19, 2026, 8 a.m. &amp;mdash; 20 Dec. 2026, 19:00 UTC &amp;nbsp;&lt;a href="/event/3520.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
-Location: &lt;a href="http://maps.yandex.com/?text=INSAT%20University%2C%20Tunis%2C%20Tunisia"&gt;INSAT University, Tunis, Tunisia&lt;/a&gt;&lt;br/&gt;
-Offical URL: &lt;a href="https://ctf.securinets.tn/" rel="nofollow"&gt;https://ctf.securinets.tn/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0.00&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/5084"&gt;Securinets&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3520</guid><start_date>20261219T080000</start_date><finish_date>20261220T190000</finish_date><logo_url>/media/events/logo_141.png</logo_url><url>https://ctf.securinets.tn/</url><ctftime_url>/event/3520</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Prequalified</restrictions><location>INSAT University, Tunis, Tunisia</location><onsite>True</onsite><organizers>[{"id": 5084, "name": "Securinets"}]</organizers><ctf_id>105</ctf_id><ctf_name>Securinets CTF</ctf_name></item><item><title>Cyber Ninja CTF 2026 - BLACKOUT</title><link>https://ctftime.org/event/3490</link><description>
-Name: Cyber Ninja CTF 2026 - BLACKOUT (an &lt;a href="/ctf/1739"&gt;Cyber Ninja CTF&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 19, 2026, 9 a.m. &amp;mdash; 20 Dec. 2026, 09:00 UTC &amp;nbsp;&lt;a href="/event/3490.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
-
-Offical URL: &lt;a href="https://www.cyber-ninja-ctf.fr/" rel="nofollow"&gt;https://www.cyber-ninja-ctf.fr/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/190074"&gt;OteriHack&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3490</guid><start_date>20261219T090000</start_date><finish_date>20261220T090000</finish_date><logo_url>/media/events/66a76ec5022678cdd16d2d5a_Design_sans_titre_14.png</logo_url><url>https://www.cyber-ninja-ctf.fr/</url><ctftime_url>/event/3490</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Individual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 190074, "name": "OteriHack"}]</organizers><ctf_id>1739</ctf_id><ctf_name>Cyber Ninja CTF</ctf_name></item><item><title>BackdoorCTF 2026</title><link>https://ctftime.org/event/3472</link><description>
-Name: BackdoorCTF 2026 (an &lt;a href="/ctf/49"&gt;BackdoorCTF&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 19, 2026, noon &amp;mdash; 20 Dec. 2026, 12:00 UTC &amp;nbsp;&lt;a href="/event/3472.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
-
-Offical URL: &lt;a href="https://backdoor.infoseciitr.in/" rel="nofollow"&gt;https://backdoor.infoseciitr.in/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 77.38&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/16691"&gt;InfoSecIITR&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3472</guid><start_date>20261219T120000</start_date><finish_date>20261220T120000</finish_date><logo_url>/media/events/0b4a317ba84bb2bd6e871c5eec6fdb00_1_1.png</logo_url><url>https://backdoor.infoseciitr.in/</url><ctftime_url>/event/3472</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>77.38</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 16691, "name": "InfoSecIITR"}]</organizers><ctf_id>49</ctf_id><ctf_name>BackdoorCTF</ctf_name></item><item><title>Sherlock'd CTF 2026 Qualifiers</title><link>https://ctftime.org/event/3543</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Sat, 19 Dec 2026 12:12:19 -0000</lastBuildDate><item><title>Sherlock'd CTF 2026 Qualifiers</title><link>https://ctftime.org/event/3543</link><description>
 Name: Sherlock&amp;#39;d CTF 2026 Qualifiers (an &lt;a href="/ctf/1791"&gt;Sherlock&amp;#39;d&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 20, 2026, 4:30 a.m. &amp;mdash; 20 Dec. 2026, 16:30 UTC &amp;nbsp;&lt;a href="/event/3543.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
