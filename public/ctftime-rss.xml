@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Sat, 19 Dec 2026 17:05:41 -0000</lastBuildDate><item><title>Sherlock'd CTF 2026 Qualifiers</title><link>https://ctftime.org/event/3543</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Sat, 19 Dec 2026 21:18:08 -0000</lastBuildDate><item><title>Sherlock'd CTF 2026 Qualifiers</title><link>https://ctftime.org/event/3543</link><description>
 Name: Sherlock&amp;#39;d CTF 2026 Qualifiers (an &lt;a href="/ctf/1791"&gt;Sherlock&amp;#39;d&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 20, 2026, 4:30 a.m. &amp;mdash; 20 Dec. 2026, 16:30 UTC &amp;nbsp;&lt;a href="/event/3543.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -41,7 +41,21 @@ Event organizers:
 &lt;a href="/team/419270"&gt;idktheflag&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3429</guid><start_date>20261226T010000</start_date><finish_date>20261228T045959</finish_date><logo_url>/media/events/f80d057ee038a0fa050cfbe48060411f_1.png</logo_url><url>http://ctf.idktheflag.sh/</url><ctftime_url>/event/3429</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 419270, "name": "idktheflag"}]</organizers><ctf_id>1607</ctf_id><ctf_name>idktheCTF</ctf_name></item><item><title>ASIS CTF Finals 2026</title><link>https://ctftime.org/event/3062</link><description>
+</description><guid>https://ctftime.org/event/3429</guid><start_date>20261226T010000</start_date><finish_date>20261228T045959</finish_date><logo_url>/media/events/f80d057ee038a0fa050cfbe48060411f_1.png</logo_url><url>http://ctf.idktheflag.sh/</url><ctftime_url>/event/3429</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 419270, "name": "idktheflag"}]</organizers><ctf_id>1607</ctf_id><ctf_name>idktheCTF</ctf_name></item><item><title>BYPASS CTF 2026–27 Qualifiers</title><link>https://ctftime.org/event/3548</link><description>
+Name: BYPASS CTF 2026–27 Qualifiers (an &lt;a href="/ctf/1471"&gt;BYPASS CTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Dec. 26, 2026, 5 a.m. &amp;mdash; 27 Dec. 2026, 17:00 UTC &amp;nbsp;&lt;a href="/event/3548.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://bypassctf.isdf.tech/" rel="nofollow"&gt;https://bypassctf.isdf.tech/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/418683"&gt;ISDF AIT&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3548</guid><start_date>20261226T050000</start_date><finish_date>20261227T170000</finish_date><logo_url>/media/events/uploadedManual-6b1839b434816_2.png</logo_url><url>https://bypassctf.isdf.tech/</url><ctftime_url>/event/3548</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 418683, "name": "ISDF AIT"}]</organizers><ctf_id>1471</ctf_id><ctf_name>BYPASS CTF</ctf_name></item><item><title>ASIS CTF Finals 2026</title><link>https://ctftime.org/event/3062</link><description>
 Name: ASIS CTF Finals 2026 (an &lt;a href="/ctf/59"&gt;ASIS CTF Finals&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 27, 2026, 2 p.m. &amp;mdash; 28 Dec. 2026, 14:00 UTC &amp;nbsp;&lt;a href="/event/3062.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -69,7 +83,21 @@ Event organizers:
 &lt;a href="/team/454659"&gt;pothloe cft&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3516</guid><start_date>20261227T200000</start_date><finish_date>20261229T200000</finish_date><logo_url></logo_url><url>https://pothloe.cc/</url><ctftime_url>/event/3516</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 454659, "name": "pothloe cft"}]</organizers><ctf_id>1764</ctf_id><ctf_name>pothloe CTF</ctf_name></item><item><title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS</title><link>https://ctftime.org/event/3511</link><description>
+</description><guid>https://ctftime.org/event/3516</guid><start_date>20261227T200000</start_date><finish_date>20261229T200000</finish_date><logo_url></logo_url><url>https://pothloe.cc/</url><ctftime_url>/event/3516</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 454659, "name": "pothloe cft"}]</organizers><ctf_id>1764</ctf_id><ctf_name>pothloe CTF</ctf_name></item><item><title>AutoReply CTF 2026</title><link>https://ctftime.org/event/3547</link><description>
+Name: AutoReply CTF 2026 (an &lt;a href="/ctf/1794"&gt;AutoReply CTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Dec. 28, 2026, 9 a.m. &amp;mdash; 29 Dec. 2026, 09:00 UTC &amp;nbsp;&lt;a href="/event/3547.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://autoreplypro.xyz/" rel="nofollow"&gt;https://autoreplypro.xyz/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/458537"&gt;Auto Reply&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3547</guid><start_date>20261228T090000</start_date><finish_date>20261229T090000</finish_date><logo_url>/media/events/ceeb4dc19ecf5855734c55a406357f8c.jpg</logo_url><url>https://autoreplypro.xyz/</url><ctftime_url>/event/3547</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Individual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 458537, "name": "Auto Reply"}]</organizers><ctf_id>1794</ctf_id><ctf_name>AutoReply CTF</ctf_name></item><item><title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS</title><link>https://ctftime.org/event/3511</link><description>
 Name: THE FINAL EXPLOIT CTF 2026- QUALIFIERS (an &lt;a href="/ctf/1766"&gt;THE FINAL EXPLOIT CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 29, 2026, noon &amp;mdash; 31 Dec. 2026, 12:00 UTC &amp;nbsp;&lt;a href="/event/3511.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -153,7 +181,21 @@ Event organizers:
 &lt;a href="/team/445438"&gt;Rare Byte Hub&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3544</guid><start_date>20270116T120000</start_date><finish_date>20270117T120000</finish_date><logo_url>/media/events/rare-byte-hub_2.png</logo_url><url>https://ctf.rarebytehub.com/events/entropy</url><ctftime_url>/event/3544</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 445438, "name": "Rare Byte Hub"}]</organizers><ctf_id>1793</ctf_id><ctf_name>Entropy CTF</ctf_name></item><item><title>2027 Embedded Capture the Flag</title><link>https://ctftime.org/event/3527</link><description>
+</description><guid>https://ctftime.org/event/3544</guid><start_date>20270116T120000</start_date><finish_date>20270117T120000</finish_date><logo_url>/media/events/rare-byte-hub_2.png</logo_url><url>https://ctf.rarebytehub.com/events/entropy</url><ctftime_url>/event/3544</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 445438, "name": "Rare Byte Hub"}]</organizers><ctf_id>1793</ctf_id><ctf_name>Entropy CTF</ctf_name></item><item><title>Black Owl 2027 - Parcours initié</title><link>https://ctftime.org/event/3546</link><description>
+Name: Black Owl 2027 - Parcours initié (an &lt;a href="/ctf/1798"&gt;Black Owl&lt;/a&gt; event.)&lt;br/&gt;
+Date: Jan. 16, 2027, 12:30 p.m. &amp;mdash; 16 Jan. 2027, 16:30 UTC &amp;nbsp;&lt;a href="/event/3546.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
+Location: &lt;a href="http://maps.yandex.com/?text=France%2C%20Dijon"&gt;France, Dijon&lt;/a&gt;&lt;br/&gt;
+Offical URL: &lt;a href="https://blackowl.fr/" rel="nofollow"&gt;https://blackowl.fr/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/459187"&gt;PolyBreach&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3546</guid><start_date>20270116T123000</start_date><finish_date>20270116T163000</finish_date><logo_url>/media/events/black-polytech-5.fw.png</logo_url><url>https://blackowl.fr/</url><ctftime_url>/event/3546</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location>France, Dijon</location><onsite>True</onsite><organizers>[{"id": 459187, "name": "PolyBreach"}]</organizers><ctf_id>1798</ctf_id><ctf_name>Black Owl</ctf_name></item><item><title>2027 Embedded Capture the Flag</title><link>https://ctftime.org/event/3527</link><description>
 Name: 2027 Embedded Capture the Flag (an &lt;a href="/ctf/364"&gt;MITRE eCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Jan. 20, 2027, 5 p.m. &amp;mdash; 14 April 2027, 16:00 UTC &amp;nbsp;&lt;a href="/event/3527.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Attack-Defense&lt;br/&gt;
@@ -209,7 +251,21 @@ Event organizers:
 &lt;a href="/team/457896"&gt;Rawstrix CTF&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3530</guid><start_date>20270126T043000</start_date><finish_date>20270127T043000</finish_date><logo_url>/media/events/rawstrix-app-icon-dark-square-1024_3.png</logo_url><url>https://rawstrix.com/ctf/</url><ctftime_url>/event/3530</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed>https://ctftime.org/live/3530/</live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 457896, "name": "Rawstrix"}]</organizers><ctf_id>1786</ctf_id><ctf_name>Rawstrix CTF</ctf_name></item><item><title>BITSCTF 2027</title><link>https://ctftime.org/event/3533</link><description>
+</description><guid>https://ctftime.org/event/3530</guid><start_date>20270126T043000</start_date><finish_date>20270127T043000</finish_date><logo_url>/media/events/rawstrix-app-icon-dark-square-1024_3.png</logo_url><url>https://rawstrix.com/ctf/</url><ctftime_url>/event/3530</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed>https://ctftime.org/live/3530/</live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 457896, "name": "Rawstrix"}]</organizers><ctf_id>1786</ctf_id><ctf_name>Rawstrix CTF</ctf_name></item><item><title>HackDay 2027 - Qualifications</title><link>https://ctftime.org/event/3538</link><description>
+Name: HackDay 2027 - Qualifications (an &lt;a href="/ctf/1060"&gt;HackDayCTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Jan. 29, 2027, 7 p.m. &amp;mdash; 31 Jan. 2027, 19:00 UTC &amp;nbsp;&lt;a href="/event/3538.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://hackday.fr/" rel="nofollow"&gt;https://hackday.fr/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/277562"&gt;HackDayCTF&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3538</guid><start_date>20270129T190000</start_date><finish_date>20270131T190000</finish_date><logo_url>/media/events/Logo_HackDay_2027_v2.png</logo_url><url>https://hackday.fr/</url><ctftime_url>/event/3538</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Academic</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 277562, "name": "HackDayCTF"}]</organizers><ctf_id>1060</ctf_id><ctf_name>HackDayCTF</ctf_name></item><item><title>BITSCTF 2027</title><link>https://ctftime.org/event/3533</link><description>
 Name: BITSCTF 2027 (an &lt;a href="/ctf/182"&gt;BITSCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Feb. 5, 2027, 6:30 a.m. &amp;mdash; 07 Feb. 2027, 06:30 UTC &amp;nbsp;&lt;a href="/event/3533.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -237,7 +293,21 @@ Event organizers:
 &lt;a href="/team/185636"&gt;PBR&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3515</guid><start_date>20270220T020000</start_date><finish_date>20270222T020000</finish_date><logo_url></logo_url><url>https://lac.tf/</url><ctftime_url>/event/3515</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>75.96</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 185636, "name": "PBR"}]</organizers><ctf_id>820</ctf_id><ctf_name>LA CTF</ctf_name></item><item><title>NullOrigin CTF Qualifier 2027: Space Edition </title><link>https://ctftime.org/event/3528</link><description>
+</description><guid>https://ctftime.org/event/3515</guid><start_date>20270220T020000</start_date><finish_date>20270222T020000</finish_date><logo_url></logo_url><url>https://lac.tf/</url><ctftime_url>/event/3515</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>75.96</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 185636, "name": "PBR"}]</organizers><ctf_id>820</ctf_id><ctf_name>LA CTF</ctf_name></item><item><title>GCC CTF 2027</title><link>https://ctftime.org/event/3550</link><description>
+Name: GCC CTF 2027 (an &lt;a href="/ctf/1062"&gt;GCC CTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Feb. 20, 2027, 8 p.m. &amp;mdash; 21 Feb. 2027, 06:00 UTC &amp;nbsp;&lt;a href="/event/3550.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
+Location: &lt;a href="http://maps.yandex.com/?text=ENSIBS%2C%20Vannes"&gt;ENSIBS, Vannes&lt;/a&gt;&lt;br/&gt;
+Offical URL: &lt;a href="https://ctf.gcc-ensibs.fr/" rel="nofollow"&gt;https://ctf.gcc-ensibs.fr/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/246488"&gt;Galette Cidre CTF&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3550</guid><start_date>20270220T200000</start_date><finish_date>20270221T060000</finish_date><logo_url>/media/events/Logo_GCC_White_Font_1.png</logo_url><url>https://ctf.gcc-ensibs.fr/</url><ctftime_url>/event/3550</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location>ENSIBS, Vannes</location><onsite>True</onsite><organizers>[{"id": 246488, "name": "Galette Cidre CTF"}]</organizers><ctf_id>1062</ctf_id><ctf_name>GCC CTF</ctf_name></item><item><title>NullOrigin CTF Qualifier 2027: Space Edition </title><link>https://ctftime.org/event/3528</link><description>
 Name: NullOrigin CTF Qualifier 2027: Space Edition  (an &lt;a href="/ctf/1633"&gt;Null Origin&lt;/a&gt; event.)&lt;br/&gt;
 Date: Feb. 27, 2027, 4:30 a.m. &amp;mdash; 27 Feb. 2027, 16:30 UTC &amp;nbsp;&lt;a href="/event/3528.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -265,7 +335,21 @@ Event organizers:
 &lt;a href="/team/270643"&gt;EHAX&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3522</guid><start_date>20270227T063000</start_date><finish_date>20270228T183000</finish_date><logo_url>/media/events/EHAX_LOGO.png</logo_url><url>https://ctf.ehax.in/</url><ctftime_url>/event/3522</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>31.47</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 270643, "name": "EHAX"}]</organizers><ctf_id>1244</ctf_id><ctf_name>EHAX CTF</ctf_name></item><item><title>JerseyCTF VII</title><link>https://ctftime.org/event/3458</link><description>
+</description><guid>https://ctftime.org/event/3522</guid><start_date>20270227T063000</start_date><finish_date>20270228T183000</finish_date><logo_url>/media/events/EHAX_LOGO.png</logo_url><url>https://ctf.ehax.in/</url><ctftime_url>/event/3522</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>31.47</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 270643, "name": "EHAX"}]</organizers><ctf_id>1244</ctf_id><ctf_name>EHAX CTF</ctf_name></item><item><title>HackDay 2027 - Finale</title><link>https://ctftime.org/event/3539</link><description>
+Name: HackDay 2027 - Finale (an &lt;a href="/ctf/1060"&gt;HackDayCTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: March 12, 2027, 7 p.m. &amp;mdash; 13 March 2027, 19:00 UTC &amp;nbsp;&lt;a href="/event/3539.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
+Location: &lt;a href="http://maps.yandex.com/?text=Noisy-le-Grand%2C%20France"&gt;Noisy-le-Grand, France&lt;/a&gt;&lt;br/&gt;
+Offical URL: &lt;a href="https://hackday.fr/" rel="nofollow"&gt;https://hackday.fr/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/277562"&gt;HackDayCTF&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3539</guid><start_date>20270312T190000</start_date><finish_date>20270313T190000</finish_date><logo_url>/media/events/Logo_HackDay_2027_v2_1.png</logo_url><url>https://hackday.fr/</url><ctftime_url>/event/3539</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Prequalified</restrictions><location>Noisy-le-Grand, France</location><onsite>True</onsite><organizers>[{"id": 277562, "name": "HackDayCTF"}]</organizers><ctf_id>1060</ctf_id><ctf_name>HackDayCTF</ctf_name></item><item><title>JerseyCTF VII</title><link>https://ctftime.org/event/3458</link><description>
 Name: JerseyCTF VII (an &lt;a href="/ctf/724"&gt;JerseyCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: March 13, 2027, 5 p.m. &amp;mdash; 14 March 2027, 16:00 UTC &amp;nbsp;&lt;a href="/event/3458.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
