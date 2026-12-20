@@ -1,19 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Sat, 19 Dec 2026 21:18:08 -0000</lastBuildDate><item><title>Sherlock'd CTF 2026 Qualifiers</title><link>https://ctftime.org/event/3543</link><description>
-Name: Sherlock&amp;#39;d CTF 2026 Qualifiers (an &lt;a href="/ctf/1791"&gt;Sherlock&amp;#39;d&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 20, 2026, 4:30 a.m. &amp;mdash; 20 Dec. 2026, 16:30 UTC &amp;nbsp;&lt;a href="/event/3543.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
-
-Offical URL: &lt;a href="https://sherlockd.gdgrvce.club/" rel="nofollow"&gt;https://sherlockd.gdgrvce.club/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0.00&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/450860"&gt;GDG RVCE&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3543</guid><start_date>20261220T043000</start_date><finish_date>20261220T163000</finish_date><logo_url>/media/events/gdg-logo_21_1.png</logo_url><url>https://sherlockd.gdgrvce.club/</url><ctftime_url>/event/3543</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 450860, "name": "GDG RVCE"}]</organizers><ctf_id>1791</ctf_id><ctf_name>Sherlock'd</ctf_name></item><item><title>Operacion Carbon 2026</title><link>https://ctftime.org/event/3540</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Sun, 20 Dec 2026 05:01:22 -0000</lastBuildDate><item><title>Operacion Carbon 2026</title><link>https://ctftime.org/event/3540</link><description>
 Name: Operacion Carbon 2026 (an &lt;a href="/ctf/1777"&gt;El Hacker Etico AI Labs: Operacion Carbon&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 25, 2026, 8 a.m. &amp;mdash; 27 Dec. 2026, 22:59 UTC &amp;nbsp;&lt;a href="/event/3540.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -153,7 +139,21 @@ Event organizers:
 &lt;a href="/team/139261"&gt;UofTCTF&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3508</guid><start_date>20270109T000000</start_date><finish_date>20270111T000000</finish_date><logo_url>/media/events/7b576d2f44aeac3b063383d70b37d407.jpg</logo_url><url>https://ctf.uoftctf.org/</url><ctftime_url>/event/3508</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>50.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 139261, "name": "UofTCTF"}]</organizers><ctf_id>1052</ctf_id><ctf_name>UofTCTF</ctf_name></item><item><title>JordanSec CTF 2027</title><link>https://ctftime.org/event/3514</link><description>
+</description><guid>https://ctftime.org/event/3508</guid><start_date>20270109T000000</start_date><finish_date>20270111T000000</finish_date><logo_url>/media/events/7b576d2f44aeac3b063383d70b37d407.jpg</logo_url><url>https://ctf.uoftctf.org/</url><ctftime_url>/event/3508</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>50.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 139261, "name": "UofTCTF"}]</organizers><ctf_id>1052</ctf_id><ctf_name>UofTCTF</ctf_name></item><item><title>New Year CTF 2027</title><link>https://ctftime.org/event/3549</link><description>
+Name: New Year CTF 2027 (an &lt;a href="/ctf/1066"&gt;New Year CTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Jan. 9, 2027, 9 a.m. &amp;mdash; 10 Jan. 2027, 09:00 UTC &amp;nbsp;&lt;a href="/event/3549.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="http://ctf-spcs.mf.grsu.by/" rel="nofollow"&gt;http://ctf-spcs.mf.grsu.by/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 29.68&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/269281"&gt;Beavers0&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3549</guid><start_date>20270109T090000</start_date><finish_date>20270110T090000</finish_date><logo_url>/media/events/NY2026_3.jpg</logo_url><url>http://ctf-spcs.mf.grsu.by/</url><ctftime_url>/event/3549</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>29.68</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 269281, "name": "Beavers0"}]</organizers><ctf_id>1066</ctf_id><ctf_name>New Year CTF</ctf_name></item><item><title>JordanSec CTF 2027</title><link>https://ctftime.org/event/3514</link><description>
 Name: JordanSec CTF 2027 (an &lt;a href="/ctf/1735"&gt;JordanSec CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Jan. 15, 2027, noon &amp;mdash; 16 Jan. 2027, 12:00 UTC &amp;nbsp;&lt;a href="/event/3514.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
