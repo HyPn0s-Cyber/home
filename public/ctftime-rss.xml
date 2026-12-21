@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Sun, 20 Dec 2026 21:35:21 -0000</lastBuildDate><item><title>Operacion Carbon 2026</title><link>https://ctftime.org/event/3540</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Mon, 21 Dec 2026 05:40:02 -0000</lastBuildDate><item><title>Operacion Carbon 2026</title><link>https://ctftime.org/event/3540</link><description>
 Name: Operacion Carbon 2026 (an &lt;a href="/ctf/1777"&gt;El Hacker Etico AI Labs: Operacion Carbon&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 25, 2026, 8 a.m. &amp;mdash; 27 Dec. 2026, 22:59 UTC &amp;nbsp;&lt;a href="/event/3540.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -41,21 +41,7 @@ Event organizers:
 &lt;a href="/team/418683"&gt;ISDF AIT&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3548</guid><start_date>20261226T050000</start_date><finish_date>20261227T170000</finish_date><logo_url>/media/events/uploadedManual-6b1839b434816_2.png</logo_url><url>https://unstop.com/o/Yj1aRyi</url><ctftime_url>/event/3548</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 418683, "name": "ISDF AIT"}]</organizers><ctf_id>1471</ctf_id><ctf_name>BYPASS CTF</ctf_name></item><item><title>ASIS CTF Finals 2026</title><link>https://ctftime.org/event/3062</link><description>
-Name: ASIS CTF Finals 2026 (an &lt;a href="/ctf/59"&gt;ASIS CTF Finals&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 27, 2026, 2 p.m. &amp;mdash; 28 Dec. 2026, 14:00 UTC &amp;nbsp;&lt;a href="/event/3062.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
-
-Offical URL: &lt;a href="https://asisctf.com/" rel="nofollow"&gt;https://asisctf.com/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 99.38&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/4140"&gt;ASIS&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3062</guid><start_date>20261227T140000</start_date><finish_date>20261228T140000</finish_date><logo_url>/media/events/asis_logo_2.png</logo_url><url>https://asisctf.com/</url><ctftime_url>/event/3062</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>99.38</weight><live_feed>https://ctftime.org/live/3062/</live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 4140, "name": "ASIS"}]</organizers><ctf_id>59</ctf_id><ctf_name>ASIS CTF Finals</ctf_name></item><item><title>pothloe CTF 2026</title><link>https://ctftime.org/event/3516</link><description>
+</description><guid>https://ctftime.org/event/3548</guid><start_date>20261226T050000</start_date><finish_date>20261227T170000</finish_date><logo_url>/media/events/uploadedManual-6b1839b434816_2.png</logo_url><url>https://unstop.com/o/Yj1aRyi</url><ctftime_url>/event/3548</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 418683, "name": "ISDF AIT"}]</organizers><ctf_id>1471</ctf_id><ctf_name>BYPASS CTF</ctf_name></item><item><title>pothloe CTF 2026</title><link>https://ctftime.org/event/3516</link><description>
 Name: pothloe CTF 2026 (an &lt;a href="/ctf/1764"&gt;pothloe CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 27, 2026, 8 p.m. &amp;mdash; 29 Dec. 2026, 20:00 UTC &amp;nbsp;&lt;a href="/event/3516.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
