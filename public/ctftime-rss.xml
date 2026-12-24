@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Thu, 24 Dec 2026 13:52:33 -0000</lastBuildDate><item><title>Operacion Carbon 2026</title><link>https://ctftime.org/event/3540</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Thu, 24 Dec 2026 22:53:52 -0000</lastBuildDate><item><title>Operacion Carbon 2026</title><link>https://ctftime.org/event/3540</link><description>
 Name: Operacion Carbon 2026 (an &lt;a href="/ctf/1777"&gt;El Hacker Etico AI Labs: Operacion Carbon&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 25, 2026, 8 a.m. &amp;mdash; 27 Dec. 2026, 22:59 UTC &amp;nbsp;&lt;a href="/event/3540.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -27,8 +27,8 @@ Event organizers:
 &lt;a href="/team/307413"&gt;RE:UN10N&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3554</guid><start_date>20261225T130000</start_date><finish_date>20261226T130000</finish_date><logo_url>/media/events/2026.jpeg</logo_url><url>https://reun10n.2026.ctf.onl/</url><ctftime_url>/event/3554</ctftime_url><format>3</format><format_text>Hack quest</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Casual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 307413, "name": "RE:UN10N"}]</organizers><ctf_id>1797</ctf_id><ctf_name>RE:UN10N CTF</ctf_name></item><item><title>idktheCTF 2026</title><link>https://ctftime.org/event/3429</link><description>
-Name: idktheCTF 2026 (an &lt;a href="/ctf/1607"&gt;idktheCTF&lt;/a&gt; event.)&lt;br/&gt;
+</description><guid>https://ctftime.org/event/3554</guid><start_date>20261225T130000</start_date><finish_date>20261226T130000</finish_date><logo_url>/media/events/2026.jpeg</logo_url><url>https://reun10n.2026.ctf.onl/</url><ctftime_url>/event/3554</ctftime_url><format>3</format><format_text>Hack quest</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Casual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 307413, "name": "RE:UN10N"}]</organizers><ctf_id>1797</ctf_id><ctf_name>RE:UN10N CTF</ctf_name></item><item><title>idktheCTF 2026 [$40,000 in prizes!]</title><link>https://ctftime.org/event/3429</link><description>
+Name: idktheCTF 2026 [$40,000 in prizes!] (an &lt;a href="/ctf/1607"&gt;idktheCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 26, 2026, 1 a.m. &amp;mdash; 28 Dec. 2026, 04:59 UTC &amp;nbsp;&lt;a href="/event/3429.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
 &lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
