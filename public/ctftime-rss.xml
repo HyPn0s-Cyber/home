@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Thu, 24 Dec 2026 06:07:34 -0000</lastBuildDate><item><title>Operacion Carbon 2026</title><link>https://ctftime.org/event/3540</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Thu, 24 Dec 2026 13:52:33 -0000</lastBuildDate><item><title>Operacion Carbon 2026</title><link>https://ctftime.org/event/3540</link><description>
 Name: Operacion Carbon 2026 (an &lt;a href="/ctf/1777"&gt;El Hacker Etico AI Labs: Operacion Carbon&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 25, 2026, 8 a.m. &amp;mdash; 27 Dec. 2026, 22:59 UTC &amp;nbsp;&lt;a href="/event/3540.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -13,7 +13,21 @@ Event organizers:
 &lt;a href="/team/456711"&gt;elhackereticoAI&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3540</guid><start_date>20261225T080000</start_date><finish_date>20261227T225900</finish_date><logo_url>/media/events/Gemini_Generated_Image_1edjy41edjy41edj_1.jpeg</logo_url><url>https://operacioncarbon.elhackeretico.com/</url><ctftime_url>/event/3540</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Individual</restrictions><location>Spain</location><onsite>False</onsite><organizers>[{"id": 456711, "name": "elhackereticoAI"}]</organizers><ctf_id>1777</ctf_id><ctf_name>El Hacker Etico AI Labs: Operacion Carbon</ctf_name></item><item><title>idktheCTF 2026</title><link>https://ctftime.org/event/3429</link><description>
+</description><guid>https://ctftime.org/event/3540</guid><start_date>20261225T080000</start_date><finish_date>20261227T225900</finish_date><logo_url>/media/events/Gemini_Generated_Image_1edjy41edjy41edj_1.jpeg</logo_url><url>https://operacioncarbon.elhackeretico.com/</url><ctftime_url>/event/3540</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Individual</restrictions><location>Spain</location><onsite>False</onsite><organizers>[{"id": 456711, "name": "elhackereticoAI"}]</organizers><ctf_id>1777</ctf_id><ctf_name>El Hacker Etico AI Labs: Operacion Carbon</ctf_name></item><item><title>RE:UN10N CTF - Expedition Version</title><link>https://ctftime.org/event/3554</link><description>
+Name: RE:UN10N CTF - Expedition Version (an &lt;a href="/ctf/1797"&gt;RE:UN10N CTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Dec. 25, 2026, 1 p.m. &amp;mdash; 26 Dec. 2026, 13:00 UTC &amp;nbsp;&lt;a href="/event/3554.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Hack quest&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://reun10n.2026.ctf.onl/" rel="nofollow"&gt;https://reun10n.2026.ctf.onl/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/307413"&gt;RE:UN10N&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3554</guid><start_date>20261225T130000</start_date><finish_date>20261226T130000</finish_date><logo_url>/media/events/2026.jpeg</logo_url><url>https://reun10n.2026.ctf.onl/</url><ctftime_url>/event/3554</ctftime_url><format>3</format><format_text>Hack quest</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Casual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 307413, "name": "RE:UN10N"}]</organizers><ctf_id>1797</ctf_id><ctf_name>RE:UN10N CTF</ctf_name></item><item><title>idktheCTF 2026</title><link>https://ctftime.org/event/3429</link><description>
 Name: idktheCTF 2026 (an &lt;a href="/ctf/1607"&gt;idktheCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 26, 2026, 1 a.m. &amp;mdash; 28 Dec. 2026, 04:59 UTC &amp;nbsp;&lt;a href="/event/3429.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -83,7 +97,21 @@ Event organizers:
 &lt;a href="/team/427687"&gt;OxV01D&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3511</guid><start_date>20261229T120000</start_date><finish_date>20261231T120000</finish_date><logo_url>/media/events/4629f1fb-d404-4b4b-bd6a-4d0fe1cb157d.png</logo_url><url>https://voidteamjo.com/</url><ctftime_url>/event/3511</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 427687, "name": "OxV01D"}]</organizers><ctf_id>1766</ctf_id><ctf_name>THE FINAL EXPLOIT CTF</ctf_name></item><item><title>GaianSpace Perihelion CTF 2027</title><link>https://ctftime.org/event/3492</link><description>
+</description><guid>https://ctftime.org/event/3511</guid><start_date>20261229T120000</start_date><finish_date>20261231T120000</finish_date><logo_url>/media/events/4629f1fb-d404-4b4b-bd6a-4d0fe1cb157d.png</logo_url><url>https://voidteamjo.com/</url><ctftime_url>/event/3511</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 427687, "name": "OxV01D"}]</organizers><ctf_id>1766</ctf_id><ctf_name>THE FINAL EXPLOIT CTF</ctf_name></item><item><title>RedRoom</title><link>https://ctftime.org/event/3564</link><description>
+Name: RedRoom (an &lt;a href="/ctf/1804"&gt;RedRoom&lt;/a&gt; event.)&lt;br/&gt;
+Date: Dec. 30, 2026, 1 p.m. &amp;mdash; 31 Dec. 2026, 13:00 UTC &amp;nbsp;&lt;a href="/event/3564.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Attack-Defense&lt;br/&gt;
+&lt;b&gt;On-site&lt;/b&gt;&lt;br/&gt;
+Location: &lt;a href="http://maps.yandex.com/?text=Tunisia%2C%20Sousse"&gt;Tunisia, Sousse&lt;/a&gt;&lt;br/&gt;
+Offical URL: &lt;a href="https://red-room-website.vercel.app/" rel="nofollow"&gt;https://red-room-website.vercel.app/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/459275"&gt;Securinets_ISITCom&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3564</guid><start_date>20261230T130000</start_date><finish_date>20261231T130000</finish_date><logo_url>/media/events/redroom-logo-dark.jpg</logo_url><url>https://red-room-website.vercel.app/</url><ctftime_url>/event/3564</ctftime_url><format>2</format><format_text>Attack-Defense</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Casual</restrictions><location>Tunisia, Sousse</location><onsite>True</onsite><organizers>[{"id": 459275, "name": "Securinets_ISITCom"}]</organizers><ctf_id>1804</ctf_id><ctf_name>RedRoom</ctf_name></item><item><title>GaianSpace Perihelion CTF 2027</title><link>https://ctftime.org/event/3492</link><description>
 Name: GaianSpace Perihelion CTF 2027 (an &lt;a href="/ctf/1284"&gt;GaianSpace CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Jan. 2, 2027, 6 p.m. &amp;mdash; 03 Jan. 2027, 18:00 UTC &amp;nbsp;&lt;a href="/event/3492.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -167,7 +195,21 @@ Event organizers:
 &lt;a href="/team/459187"&gt;PolyBreach&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3546</guid><start_date>20270116T123000</start_date><finish_date>20270116T163000</finish_date><logo_url>/media/events/black-polytech-5.fw.png</logo_url><url>https://blackowl.fr/</url><ctftime_url>/event/3546</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location>France, Dijon</location><onsite>True</onsite><organizers>[{"id": 459187, "name": "PolyBreach"}]</organizers><ctf_id>1798</ctf_id><ctf_name>Black Owl</ctf_name></item><item><title>2027 Embedded Capture the Flag</title><link>https://ctftime.org/event/3527</link><description>
+</description><guid>https://ctftime.org/event/3546</guid><start_date>20270116T123000</start_date><finish_date>20270116T163000</finish_date><logo_url>/media/events/black-polytech-5.fw.png</logo_url><url>https://blackowl.fr/</url><ctftime_url>/event/3546</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location>France, Dijon</location><onsite>True</onsite><organizers>[{"id": 459187, "name": "PolyBreach"}]</organizers><ctf_id>1798</ctf_id><ctf_name>Black Owl</ctf_name></item><item><title>KnightCTF 2027</title><link>https://ctftime.org/event/3562</link><description>
+Name: KnightCTF 2027 (an &lt;a href="/ctf/721"&gt;KnightCTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Jan. 20, 2027, 3 p.m. &amp;mdash; 21 Jan. 2027, 15:00 UTC &amp;nbsp;&lt;a href="/event/3562.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://2027.knightctf.com/" rel="nofollow"&gt;https://2027.knightctf.com/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 27.68&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/141739"&gt;Knight Squad&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3562</guid><start_date>20270120T150000</start_date><finish_date>20270121T150000</finish_date><logo_url>/media/events/knightctf-logo_1.png</logo_url><url>https://2027.knightctf.com/</url><ctftime_url>/event/3562</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>27.68</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 141739, "name": "Knight Squad"}]</organizers><ctf_id>721</ctf_id><ctf_name>KnightCTF</ctf_name></item><item><title>2027 Embedded Capture the Flag</title><link>https://ctftime.org/event/3527</link><description>
 Name: 2027 Embedded Capture the Flag (an &lt;a href="/ctf/364"&gt;MITRE eCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Jan. 20, 2027, 5 p.m. &amp;mdash; 14 April 2027, 16:00 UTC &amp;nbsp;&lt;a href="/event/3527.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Attack-Defense&lt;br/&gt;
