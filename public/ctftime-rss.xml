@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Thu, 24 Dec 2026 22:53:52 -0000</lastBuildDate><item><title>Operacion Carbon 2026</title><link>https://ctftime.org/event/3540</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Fri, 25 Dec 2026 06:02:52 -0000</lastBuildDate><item><title>Operacion Carbon 2026</title><link>https://ctftime.org/event/3540</link><description>
 Name: Operacion Carbon 2026 (an &lt;a href="/ctf/1777"&gt;El Hacker Etico AI Labs: Operacion Carbon&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 25, 2026, 8 a.m. &amp;mdash; 27 Dec. 2026, 22:59 UTC &amp;nbsp;&lt;a href="/event/3540.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -83,8 +83,8 @@ Event organizers:
 &lt;a href="/team/458537"&gt;Auto Reply&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3547</guid><start_date>20261228T090000</start_date><finish_date>20261229T090000</finish_date><logo_url>/media/events/ceeb4dc19ecf5855734c55a406357f8c.jpg</logo_url><url>https://autoreplypro.xyz/</url><ctftime_url>/event/3547</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Individual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 458537, "name": "Auto Reply"}]</organizers><ctf_id>1794</ctf_id><ctf_name>AutoReply CTF</ctf_name></item><item><title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS</title><link>https://ctftime.org/event/3511</link><description>
-Name: THE FINAL EXPLOIT CTF 2026- QUALIFIERS (an &lt;a href="/ctf/1766"&gt;THE FINAL EXPLOIT CTF&lt;/a&gt; event.)&lt;br/&gt;
+</description><guid>https://ctftime.org/event/3547</guid><start_date>20261228T090000</start_date><finish_date>20261229T090000</finish_date><logo_url>/media/events/ceeb4dc19ecf5855734c55a406357f8c.jpg</logo_url><url>https://autoreplypro.xyz/</url><ctftime_url>/event/3547</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Individual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 458537, "name": "Auto Reply"}]</organizers><ctf_id>1794</ctf_id><ctf_name>AutoReply CTF</ctf_name></item><item><title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes</title><link>https://ctftime.org/event/3511</link><description>
+Name: THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes (an &lt;a href="/ctf/1766"&gt;THE FINAL EXPLOIT CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 29, 2026, noon &amp;mdash; 31 Dec. 2026, 12:00 UTC &amp;nbsp;&lt;a href="/event/3511.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
 &lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
