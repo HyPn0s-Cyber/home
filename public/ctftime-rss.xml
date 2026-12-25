@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Fri, 25 Dec 2026 13:51:32 -0000</lastBuildDate><item><title>idktheCTF 2026 [$40,000 in prizes!]</title><link>https://ctftime.org/event/3429</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Fri, 25 Dec 2026 22:55:54 -0000</lastBuildDate><item><title>idktheCTF 2026 [$40,000 in prizes!]</title><link>https://ctftime.org/event/3429</link><description>
 Name: idktheCTF 2026 [$40,000 in prizes!] (an &lt;a href="/ctf/1607"&gt;idktheCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 26, 2026, 1 a.m. &amp;mdash; 28 Dec. 2026, 04:59 UTC &amp;nbsp;&lt;a href="/event/3429.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -19,7 +19,7 @@ Date: Dec. 26, 2026, 5 a.m. &amp;mdash; 27 Dec. 2026, 17:00 UTC &amp;nbsp;&lt;a 
 Format: Jeopardy&lt;br/&gt;
 &lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
 
-Offical URL: &lt;a href="https://unstop.com/o/Yj1aRyi" rel="nofollow"&gt;https://unstop.com/o/Yj1aRyi&lt;/a&gt;&lt;br/&gt;
+Offical URL: &lt;a href="https://bypassctf.isdf.tech/" rel="nofollow"&gt;https://bypassctf.isdf.tech/&lt;/a&gt;&lt;br/&gt;
 Rating weight: 0.00&lt;br/&gt;
 
 Event organizers: 
@@ -27,7 +27,7 @@ Event organizers:
 &lt;a href="/team/418683"&gt;ISDF AIT&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3548</guid><start_date>20261226T050000</start_date><finish_date>20261227T170000</finish_date><logo_url>/media/events/uploadedManual-6b1839b434816_2.png</logo_url><url>https://unstop.com/o/Yj1aRyi</url><ctftime_url>/event/3548</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 418683, "name": "ISDF AIT"}]</organizers><ctf_id>1471</ctf_id><ctf_name>BYPASS CTF</ctf_name></item><item><title>pothloe CTF 2026</title><link>https://ctftime.org/event/3516</link><description>
+</description><guid>https://ctftime.org/event/3548</guid><start_date>20261226T050000</start_date><finish_date>20261227T170000</finish_date><logo_url>/media/events/uploadedManual-6b1839b434816_2.png</logo_url><url>https://bypassctf.isdf.tech/</url><ctftime_url>/event/3548</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 418683, "name": "ISDF AIT"}]</organizers><ctf_id>1471</ctf_id><ctf_name>BYPASS CTF</ctf_name></item><item><title>pothloe CTF 2026</title><link>https://ctftime.org/event/3516</link><description>
 Name: pothloe CTF 2026 (an &lt;a href="/ctf/1764"&gt;pothloe CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 27, 2026, 8 p.m. &amp;mdash; 29 Dec. 2026, 20:00 UTC &amp;nbsp;&lt;a href="/event/3516.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -195,7 +195,21 @@ Event organizers:
 &lt;a href="/team/87292"&gt;ectfmitre&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3527</guid><start_date>20270120T170000</start_date><finish_date>20270414T160000</finish_date><logo_url></logo_url><url>https://ectf.mitre.org/</url><ctftime_url>/event/3527</ctftime_url><format>2</format><format_text>Attack-Defense</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Academic</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 87292, "name": "ectfmitre"}]</organizers><ctf_id>364</ctf_id><ctf_name>MITRE eCTF</ctf_name></item><item><title>QUESTCON CTF 2027</title><link>https://ctftime.org/event/3545</link><description>
+</description><guid>https://ctftime.org/event/3527</guid><start_date>20270120T170000</start_date><finish_date>20270414T160000</finish_date><logo_url></logo_url><url>https://ectf.mitre.org/</url><ctftime_url>/event/3527</ctftime_url><format>2</format><format_text>Attack-Defense</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Academic</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 87292, "name": "ectfmitre"}]</organizers><ctf_id>364</ctf_id><ctf_name>MITRE eCTF</ctf_name></item><item><title>LNMHACKS CTF 2027</title><link>https://ctftime.org/event/3496</link><description>
+Name: LNMHACKS CTF 2027 (an &lt;a href="/ctf/1474"&gt;LNMHacks CTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Jan. 22, 2027, midnight &amp;mdash; 24 Jan. 2027, 00:00 UTC &amp;nbsp;&lt;a href="/event/3496.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://lnmhacks.live/" rel="nofollow"&gt;https://lnmhacks.live/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/217084"&gt;d$Und34d0g$&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3496</guid><start_date>20270122T000000</start_date><finish_date>20270124T000000</finish_date><logo_url>/media/events/logo_140.png</logo_url><url>https://lnmhacks.live/</url><ctftime_url>/event/3496</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 217084, "name": "u3fi"}]</organizers><ctf_id>1474</ctf_id><ctf_name>LNMHacks CTF</ctf_name></item><item><title>QUESTCON CTF 2027</title><link>https://ctftime.org/event/3545</link><description>
 Name: QUESTCON CTF 2027 (an &lt;a href="/ctf/1001"&gt;QUESTCON&lt;/a&gt; event.)&lt;br/&gt;
 Date: Jan. 23, 2027, 4:30 a.m. &amp;mdash; 24 Jan. 2027, 04:30 UTC &amp;nbsp;&lt;a href="/event/3545.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -279,7 +293,21 @@ Event organizers:
 &lt;a href="/team/433543"&gt;B3alth S3ciety&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3560</guid><start_date>20270205T190000</start_date><finish_date>20270206T070000</finish_date><logo_url>/media/events/cw_badge.png</logo_url><url>https://warfare.b3alth.space/</url><ctftime_url>/event/3560</ctftime_url><format>2</format><format_text>Attack-Defense</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed>https://ctftime.org/live/3560/</live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 433543, "name": "B3alth S3ciety"}]</organizers><ctf_id>1780</ctf_id><ctf_name>B3S CTF</ctf_name></item><item><title>LA CTF 2027</title><link>https://ctftime.org/event/3515</link><description>
+</description><guid>https://ctftime.org/event/3560</guid><start_date>20270205T190000</start_date><finish_date>20270206T070000</finish_date><logo_url>/media/events/cw_badge.png</logo_url><url>https://warfare.b3alth.space/</url><ctftime_url>/event/3560</ctftime_url><format>2</format><format_text>Attack-Defense</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed>https://ctftime.org/live/3560/</live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 433543, "name": "B3alth S3ciety"}]</organizers><ctf_id>1780</ctf_id><ctf_name>B3S CTF</ctf_name></item><item><title>HackYCTF 2027</title><link>https://ctftime.org/event/3563</link><description>
+Name: HackYCTF 2027 (an &lt;a href="/ctf/1806"&gt;HACKYCTF&lt;/a&gt; event.)&lt;br/&gt;
+Date: Feb. 20, 2027, 1 a.m. &amp;mdash; 21 Feb. 2027, 01:00 UTC &amp;nbsp;&lt;a href="/event/3563.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://ctf.hackyc.cc/" rel="nofollow"&gt;https://ctf.hackyc.cc/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/440389"&gt;hackyc&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3563</guid><start_date>20270220T010000</start_date><finish_date>20270221T010000</finish_date><logo_url></logo_url><url>https://ctf.hackyc.cc/</url><ctftime_url>/event/3563</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Individual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 440389, "name": "hackyc"}]</organizers><ctf_id>1806</ctf_id><ctf_name>HACKYCTF</ctf_name></item><item><title>LA CTF 2027</title><link>https://ctftime.org/event/3515</link><description>
 Name: LA CTF 2027 (an &lt;a href="/ctf/820"&gt;LA CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Feb. 20, 2027, 2 a.m. &amp;mdash; 22 Feb. 2027, 02:00 UTC &amp;nbsp;&lt;a href="/event/3515.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -391,7 +419,21 @@ Event organizers:
 &lt;a href="/team/212504"&gt;Undutmaning&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3481</guid><start_date>20270320T110000</start_date><finish_date>20270320T190000</finish_date><logo_url>/media/events/Undutmaning_ctfd_1.jpg</logo_url><url>https://undutmaning.se/</url><ctftime_url>/event/3481</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>44.75</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 212504, "name": "Undutmaning"}]</organizers><ctf_id>885</ctf_id><ctf_name>Undutmaning</ctf_name></item><item><title>OmniCTF 2027 Quals</title><link>https://ctftime.org/event/3534</link><description>
+</description><guid>https://ctftime.org/event/3481</guid><start_date>20270320T110000</start_date><finish_date>20270320T190000</finish_date><logo_url>/media/events/Undutmaning_ctfd_1.jpg</logo_url><url>https://undutmaning.se/</url><ctftime_url>/event/3481</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>44.75</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 212504, "name": "Undutmaning"}]</organizers><ctf_id>885</ctf_id><ctf_name>Undutmaning</ctf_name></item><item><title>VolgaCTF 2027 Qualifier</title><link>https://ctftime.org/event/3565</link><description>
+Name: VolgaCTF 2027 Qualifier (an &lt;a href="/ctf/52"&gt;VolgaCTF Qualifier&lt;/a&gt; event.)&lt;br/&gt;
+Date: March 27, 2027, 1 p.m. &amp;mdash; 28 March 2027, 13:00 UTC &amp;nbsp;&lt;a href="/event/3565.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
+Format: Jeopardy&lt;br/&gt;
+&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
+
+Offical URL: &lt;a href="https://volgactf.ru/en/volgactf-2027/qualifier/" rel="nofollow"&gt;https://volgactf.ru/en/volgactf-2027/qualifier/&lt;/a&gt;&lt;br/&gt;
+Rating weight: 0.00&lt;br/&gt;
+
+Event organizers: 
+
+&lt;a href="/team/27094"&gt;VolgaCTF.org&lt;/a&gt; 
+
+
+</description><guid>https://ctftime.org/event/3565</guid><start_date>20270327T130000</start_date><finish_date>20270328T130000</finish_date><logo_url>/media/events/volgactf_2026_logo_1.png</logo_url><url>https://volgactf.ru/en/volgactf-2027/qualifier/</url><ctftime_url>/event/3565</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 27094, "name": "VolgaCTF.org"}]</organizers><ctf_id>52</ctf_id><ctf_name>VolgaCTF Qualifier</ctf_name></item><item><title>OmniCTF 2027 Quals</title><link>https://ctftime.org/event/3534</link><description>
 Name: OmniCTF 2027 Quals (an &lt;a href="/ctf/1412"&gt;OmniCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: July 2, 2027, 3 p.m. &amp;mdash; 04 July 2027, 15:00 UTC &amp;nbsp;&lt;a href="/event/3534.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
