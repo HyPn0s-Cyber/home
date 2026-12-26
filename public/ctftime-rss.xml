@@ -1,33 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Fri, 25 Dec 2026 22:55:54 -0000</lastBuildDate><item><title>idktheCTF 2026 [$40,000 in prizes!]</title><link>https://ctftime.org/event/3429</link><description>
-Name: idktheCTF 2026 [$40,000 in prizes!] (an &lt;a href="/ctf/1607"&gt;idktheCTF&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 26, 2026, 1 a.m. &amp;mdash; 28 Dec. 2026, 04:59 UTC &amp;nbsp;&lt;a href="/event/3429.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
-
-Offical URL: &lt;a href="http://ctf.idktheflag.sh/" rel="nofollow"&gt;http://ctf.idktheflag.sh/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0.00&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/419270"&gt;idktheflag&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3429</guid><start_date>20261226T010000</start_date><finish_date>20261228T045959</finish_date><logo_url>/media/events/f80d057ee038a0fa050cfbe48060411f_1.png</logo_url><url>http://ctf.idktheflag.sh/</url><ctftime_url>/event/3429</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 419270, "name": "idktheflag"}]</organizers><ctf_id>1607</ctf_id><ctf_name>idktheCTF</ctf_name></item><item><title>BYPASS CTF 2026–27 Qualifiers</title><link>https://ctftime.org/event/3548</link><description>
-Name: BYPASS CTF 2026–27 Qualifiers (an &lt;a href="/ctf/1471"&gt;BYPASS CTF&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 26, 2026, 5 a.m. &amp;mdash; 27 Dec. 2026, 17:00 UTC &amp;nbsp;&lt;a href="/event/3548.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
-
-Offical URL: &lt;a href="https://bypassctf.isdf.tech/" rel="nofollow"&gt;https://bypassctf.isdf.tech/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0.00&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/418683"&gt;ISDF AIT&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3548</guid><start_date>20261226T050000</start_date><finish_date>20261227T170000</finish_date><logo_url>/media/events/uploadedManual-6b1839b434816_2.png</logo_url><url>https://bypassctf.isdf.tech/</url><ctftime_url>/event/3548</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 418683, "name": "ISDF AIT"}]</organizers><ctf_id>1471</ctf_id><ctf_name>BYPASS CTF</ctf_name></item><item><title>pothloe CTF 2026</title><link>https://ctftime.org/event/3516</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Sat, 26 Dec 2026 05:52:52 -0000</lastBuildDate><item><title>pothloe CTF 2026</title><link>https://ctftime.org/event/3516</link><description>
 Name: pothloe CTF 2026 (an &lt;a href="/ctf/1764"&gt;pothloe CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 27, 2026, 8 p.m. &amp;mdash; 29 Dec. 2026, 20:00 UTC &amp;nbsp;&lt;a href="/event/3516.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
