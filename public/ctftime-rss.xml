@@ -1,19 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Mon, 28 Dec 2026 06:40:06 -0000</lastBuildDate><item><title>AutoReply CTF 2026</title><link>https://ctftime.org/event/3547</link><description>
-Name: AutoReply CTF 2026 (an &lt;a href="/ctf/1794"&gt;AutoReply CTF&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 28, 2026, 9 a.m. &amp;mdash; 29 Dec. 2026, 09:00 UTC &amp;nbsp;&lt;a href="/event/3547.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
-
-Offical URL: &lt;a href="https://autoreplypro.xyz/" rel="nofollow"&gt;https://autoreplypro.xyz/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/458537"&gt;Auto Reply&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3547</guid><start_date>20261228T090000</start_date><finish_date>20261229T090000</finish_date><logo_url>/media/events/ceeb4dc19ecf5855734c55a406357f8c.jpg</logo_url><url>https://autoreplypro.xyz/</url><ctftime_url>/event/3547</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>False</public_votable><weight>0</weight><live_feed></live_feed><restrictions>Individual</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 458537, "name": "Auto Reply"}]</organizers><ctf_id>1794</ctf_id><ctf_name>AutoReply CTF</ctf_name></item><item><title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes</title><link>https://ctftime.org/event/3511</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Mon, 28 Dec 2026 22:29:28 -0000</lastBuildDate><item><title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes</title><link>https://ctftime.org/event/3511</link><description>
 Name: THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes (an &lt;a href="/ctf/1766"&gt;THE FINAL EXPLOIT CTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 29, 2026, noon &amp;mdash; 31 Dec. 2026, 12:00 UTC &amp;nbsp;&lt;a href="/event/3511.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Jeopardy&lt;br/&gt;
@@ -139,7 +125,7 @@ Event organizers:
 &lt;a href="/team/141739"&gt;Knight Squad&lt;/a&gt; 
 
 
-</description><guid>https://ctftime.org/event/3562</guid><start_date>20270120T150000</start_date><finish_date>20270121T150000</finish_date><logo_url>/media/events/knightctf-logo_1.png</logo_url><url>https://2027.knightctf.com/</url><ctftime_url>/event/3562</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>27.68</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 141739, "name": "Knight Squad"}]</organizers><ctf_id>721</ctf_id><ctf_name>KnightCTF</ctf_name></item><item><title>2027 Embedded Capture the Flag</title><link>https://ctftime.org/event/3527</link><description>
+</description><guid>https://ctftime.org/event/3562</guid><start_date>20270120T150000</start_date><finish_date>20270121T150000</finish_date><logo_url>/media/events/knightctf_logo_ctftime.png</logo_url><url>https://2027.knightctf.com/</url><ctftime_url>/event/3562</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>27.68</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 141739, "name": "Knight Squad"}]</organizers><ctf_id>721</ctf_id><ctf_name>KnightCTF</ctf_name></item><item><title>2027 Embedded Capture the Flag</title><link>https://ctftime.org/event/3527</link><description>
 Name: 2027 Embedded Capture the Flag (an &lt;a href="/ctf/364"&gt;MITRE eCTF&lt;/a&gt; event.)&lt;br/&gt;
 Date: Jan. 20, 2027, 5 p.m. &amp;mdash; 14 April 2027, 16:00 UTC &amp;nbsp;&lt;a href="/event/3527.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Attack-Defense&lt;br/&gt;
