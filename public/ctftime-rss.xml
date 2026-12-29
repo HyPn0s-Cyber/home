@@ -1,19 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Tue, 29 Dec 2026 07:08:33 -0000</lastBuildDate><item><title>THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes</title><link>https://ctftime.org/event/3511</link><description>
-Name: THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes (an &lt;a href="/ctf/1766"&gt;THE FINAL EXPLOIT CTF&lt;/a&gt; event.)&lt;br/&gt;
-Date: Dec. 29, 2026, noon &amp;mdash; 31 Dec. 2026, 12:00 UTC &amp;nbsp;&lt;a href="/event/3511.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
-Format: Jeopardy&lt;br/&gt;
-&lt;b&gt;On-line&lt;/b&gt;&lt;br/&gt;
-
-Offical URL: &lt;a href="https://voidteamjo.com/" rel="nofollow"&gt;https://voidteamjo.com/&lt;/a&gt;&lt;br/&gt;
-Rating weight: 0.00&lt;br/&gt;
-
-Event organizers: 
-
-&lt;a href="/team/427687"&gt;OxV01D&lt;/a&gt; 
-
-
-</description><guid>https://ctftime.org/event/3511</guid><start_date>20261229T120000</start_date><finish_date>20261231T120000</finish_date><logo_url>/media/events/4629f1fb-d404-4b4b-bd6a-4d0fe1cb157d.png</logo_url><url>https://voidteamjo.com/</url><ctftime_url>/event/3511</ctftime_url><format>1</format><format_text>Jeopardy</format_text><public_votable>True</public_votable><weight>0.00</weight><live_feed></live_feed><restrictions>Open</restrictions><location></location><onsite>False</onsite><organizers>[{"id": 427687, "name": "OxV01D"}]</organizers><ctf_id>1766</ctf_id><ctf_name>THE FINAL EXPLOIT CTF</ctf_name></item><item><title>RedRoom</title><link>https://ctftime.org/event/3564</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>CTFtime.org: upcoming CTF events</title><link>https://ctftime.org/event/list/upcoming/rss/</link><description>CTFtime.org upcoming CTF events feed.</description><atom:link href="https://ctftime.org/event/list/upcoming/rss/" rel="self"></atom:link><language>en-us</language><lastBuildDate>Tue, 29 Dec 2026 19:56:21 -0000</lastBuildDate><item><title>RedRoom</title><link>https://ctftime.org/event/3564</link><description>
 Name: RedRoom (an &lt;a href="/ctf/1804"&gt;RedRoom&lt;/a&gt; event.)&lt;br/&gt;
 Date: Dec. 30, 2026, 1 p.m. &amp;mdash; 31 Dec. 2026, 13:00 UTC &amp;nbsp;&lt;a href="/event/3564.ics"&gt;[add to calendar]&lt;/a&gt;&lt;br/&gt;
 Format: Attack-Defense&lt;br/&gt;
